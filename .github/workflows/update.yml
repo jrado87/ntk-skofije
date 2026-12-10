@@ -35,7 +35,7 @@ jobs:
 
       - name: Shrani spremembe
         run: |
-          if git diff --quiet -- data/liga.json data/klub.json data/ntzs.json; then
+          if git diff --quiet -- data/; then
             echo "Ni novih podatkov."
             exit 0
           fi
