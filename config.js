@@ -8,4 +8,4 @@ window.NTK_FIREBASE = {
   appId: "1:311297445097:web:93641477c0da7f842eb478"
 };
 // Ključ za obvestila (korak E) – vpišemo v naslednjem koraku.
-window.NTK_VAPID_KEY = "";
+window.NTK_VAPID_KEY = "BP5IjufUWqonLPOHaey8IOldx-OKJHeI-lFzE7p2yFTOQQDsZ96ySaNyXRGW8a3l8o_UE0DWXJagbWb57ookI0U";
