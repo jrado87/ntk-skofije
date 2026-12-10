@@ -1,5 +1,20 @@
 {
- "sources": {},
- "updatedAt": "2026-12-10T10:00:00.000Z",
+ "sources": {
+  "liga": {
+   "ok": true,
+   "checkedAt": "2026-12-10T15:16:46.798Z"
+  },
+  "klub": {
+   "ok": true,
+   "checkedAt": "2026-12-10T15:16:48.166Z",
+   "changedAt": "2026-12-10T15:16:48.166Z"
+  },
+  "ntzs": {
+   "ok": true,
+   "checkedAt": "2026-12-10T15:16:50.239Z",
+   "changedAt": "2026-12-10T15:16:50.239Z"
+  }
+ },
+ "updatedAt": "2026-12-10T15:16:50.271Z",
  "note": "začetni podatki – prepiše jih prva samodejna osvežitev"
 }
