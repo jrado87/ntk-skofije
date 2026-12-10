@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NTK Škofije</title>
+<meta name="description" content="Klubska aplikacija NTK Škofije: Primorska liga, objave kluba, veteranski turnirji NTZS in klubska lestvica Top12.">
+<meta name="theme-color" content="#0a3a76">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NTK Škofije">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f2f5fa;--card:#fff;--ink:#0b1a33;--mute:#5a6780;--line:#dde3ee;--blue:#0d4a94;--deep:#0a3a76;--ball:#ff6a13;--win:#1b7f4b;--loss:#c2332a;--draw:#9a7a00;--tint:#e9f0fb;--link:#0d4a94;
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#07132a;--card:#0e1f3d;--ink:#e8eef8;--mute:#9fb0cc;--line:#1f3257;--deep:#061b3c;--win:#4fd18b;--loss:#ff7a70;--draw:#f2c94c;--tint:#13284d;--link:#8dbbf5}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:26px;margin:22px 0 10px}h3{font-size:21px}
+a{color:var(--link)}
+.muted{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* glava */
+.top{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff;padding:calc(10px + var(--safe-t)) 16px 10px;display:flex;align-items:center;gap:12px}
+.top img{width:36px;height:36px;border-radius:9px}
+.top h1{font-size:24px;flex:1}
+.top h1 small{display:block;font:500 13px Barlow,system-ui,sans-serif;color:#b8cbe8}
+.iconbtn{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer}
+.iconbtn:focus-visible,.chip:focus-visible,.nav a:focus-visible,.btn:focus-visible{outline:3px solid var(--ball);outline-offset:2px}
+.langsel{appearance:none;-webkit-appearance:none;height:44px;padding:0 30px 0 14px;border-radius:22px;border:0;background:rgba(255,255,255,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;color:#fff;font:600 15px Barlow,system-ui,sans-serif;cursor:pointer}
+.langsel option{color:#0b1a33}
+.langsel:focus-visible{outline:3px solid var(--ball);outline-offset:2px}
+.iconbtn.spin svg{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+
+main{max-width:760px;margin:0 auto;padding:12px 14px calc(96px + var(--safe-b))}
+.view{display:none}.view.on{display:block;animation:fade .2s ease}
+@keyframes fade{from{opacity:.3;transform:translateY(4px)}}
+
+/* spodnji meni */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:var(--safe-b)}
+.nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 9px;text-decoration:none;color:var(--mute);font-size:12px;font-weight:600;min-height:56px}
+.nav a svg{width:24px;height:24px}
+.nav a[aria-current=page]{color:var(--blue)}
+@media (prefers-color-scheme:dark){.nav a[aria-current=page]{color:#8dbbf5}}
+.nav a[aria-current=page] svg{transform:translateY(-1px)}
+
+/* kartice */
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chip{flex:none;font:600 15px Barlow,system-ui,sans-serif;min-height:40px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+a.chip{text-decoration:none;display:inline-flex;align-items:center}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;border-radius:10px;background:var(--tint);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer}
+.btn.pri{background:var(--blue);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+
+/* miza – naslednja tekma */
+.pt{position:relative;background:linear-gradient(160deg,#1660b8,#0d4a94 60%,#0a3c7a);border-radius:16px;padding:16px;color:#fff;box-shadow:0 12px 26px -14px rgba(3,20,50,.7),inset 0 0 0 4px #fff;overflow:hidden;margin-bottom:12px}
+.pt>*{position:relative;z-index:1}
+.lab{display:inline-block;background:var(--ball);color:#fff;font-weight:600;font-size:13px;padding:3px 10px;border-radius:99px}
+.vs{background:linear-gradient(90deg,transparent calc(50% - 1.5px),rgba(255,255,255,.85) 0 calc(50% + 1.5px),transparent 0);display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;gap:8px;margin:14px 0 12px;text-align:center}
+.vs .team{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:24px;font-weight:700;line-height:1.05}
+.vs .rk{display:block;font:500 13px Barlow,system-ui,sans-serif;color:#cfe0f7;margin-top:3px}
+.ballx{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd0ad,#ff6a13 55%,#c94a05);box-shadow:0 5px 9px rgba(0,0,0,.35)}
+.when{background:rgba(4,22,52,.6);display:flex;justify-content:space-between;align-items:flex-end;gap:8px;flex-wrap:wrap;border-radius:10px;padding:9px 12px}
+.when .num{font-size:30px;white-space:nowrap}.when span{color:#cfe0f7;font-size:14px}
+.pt .note{font-size:14px;color:#e3ecf9;margin:9px 0 0}
+
+/* tabele */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-weight:600;color:var(--mute);text-align:left;font-size:13px;padding:6px;border-bottom:1px solid var(--line)}
+td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.us td{background:var(--tint);font-weight:600}
+tr.us td:first-child{box-shadow:inset 4px 0 var(--ball)}
+.f{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font:700 12px Barlow,system-ui,sans-serif;color:#fff}
+.f.W{background:var(--win)}.f.L{background:var(--loss)}.f.D{background:var(--draw)}
+.form{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 4px}
+.lrow{padding:9px 0;border-bottom:1px solid var(--line)}.lrow:last-of-type{border-bottom:0}
+.bar{background:var(--tint);border-radius:4px;height:7px;margin-top:3px}.bar i{display:block;height:7px;border-radius:4px;background:var(--blue)}
+
+/* seznami */
+.item{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.dt{background:var(--tint);border-radius:12px;text-align:center;padding:7px 2px 6px;align-self:start}
+.dt b{display:block;font:700 26px/1 "Barlow Condensed"}
+.dt span{display:block;font-size:12px;font-weight:600;color:var(--mute);text-transform:lowercase}
+.dt.soon{background:var(--ball);color:#fff}.dt.soon span{color:#ffe3d1}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--tint);margin:0 4px 4px 0}
+.tag.hot{background:#ffe6d6;color:#8a3200}
+@media (prefers-color-scheme:dark){.tag.hot{background:#4a2410;color:#ffc6a3}}
+.post{padding:0;overflow:hidden}
+.post img{width:100%;max-height:230px;object-fit:cover;display:block;background:var(--tint)}
+.post .in{padding:14px 16px 16px}
+.post p{margin:6px 0 0}
+.empty{padding:28px 8px;text-align:center;color:var(--mute)}
+.status{font-size:13px;color:var(--mute);text-align:center;margin:18px 0 6px}
+.install{display:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px}
+.install.on{display:block}
+.zoom img{width:100%;border-radius:12px;display:block;background:#fff}
+
+/* klubski zid */
+.stackf{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.stackf input{flex:1 1 200px}
+input,textarea{font:16px Barlow,system-ui,sans-serif;width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{resize:vertical;margin:4px 0 8px}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--ball);outline-offset:1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:8px}
+.two label{display:flex;flex-direction:column;gap:4px;color:var(--mute)}
+.btn.wide{width:100%;justify-content:center;margin-bottom:12px;min-height:48px}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:14px}
+.whoami{margin:-4px 2px 10px}
+.prev{max-width:100%;max-height:220px;border-radius:10px;display:block;margin:4px 0 8px}
+.wpost.pin{border-color:var(--ball)}
+.wtext{white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 6px}
+.wimg img{width:100%;border-radius:12px;display:block;margin:4px 0 8px}
+.evbox{display:flex;flex-wrap:wrap;gap:4px 12px;background:var(--tint);border-radius:10px;padding:8px 12px;margin-top:10px;border-left:4px solid var(--ball)}
+.react{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rbtn{min-height:36px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:15px Barlow,system-ui,sans-serif;cursor:pointer}
+.rbtn[aria-pressed=true]{background:var(--tint);border-color:var(--blue)}
+.rbtn b{font-weight:600}
+.ctog{margin-left:auto;font-weight:600}
+.cbox{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.cm{padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.cform{display:flex;gap:8px;margin-top:8px}
+.linkbtn{border:0;background:none;color:var(--mute);font-size:13px;cursor:pointer;text-decoration:underline;padding:4px}
+.menu{position:relative}.menu summary{list-style:none;cursor:pointer;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;font-size:20px;color:var(--mute)}
+.menu summary::-webkit-details-marker{display:none}
+.menu>div{position:absolute;right:0;top:38px;z-index:3;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;min-width:150px;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.tag.t-uspeh{background:#e3f4ea;color:#185c37}.tag.t-sestanek,.tag.t-najava{background:#fff0e4;color:#8a3200}.tag.t-sprememba{background:#fde8e7;color:#8c231c}.tag.t-turnir{background:#e6eefb;color:#0d4a94}
+@media (prefers-color-scheme:dark){.tag.t-uspeh{background:#123a26;color:#8fe0b3}.tag.t-sestanek,.tag.t-najava{background:#4a2410;color:#ffc6a3}.tag.t-sprememba{background:#4a1714;color:#ffb3ad}.tag.t-turnir{background:#13284d;color:#9cc3f5}}
+.toast{position:fixed;left:50%;bottom:calc(80px + var(--safe-b));transform:translateX(-50%);background:#0b1a33;color:#fff;padding:10px 16px;border-radius:10px;z-index:20;max-width:90vw}
+details summary{cursor:pointer}
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="icons/icon-192.png" alt="">
+  <h1>NTK Škofije<small id="sub">Namiznoteniški klub</small></h1>
+  <select id="lang" class="langsel" aria-label="Jezik"><option value="sl">SLO</option><option value="it">ITA</option><option value="en">ENG</option></select>
+  <button class="iconbtn" id="refresh" aria-label="Osveži podatke"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
+</header>
+
+<main>
+  <div class="install" id="install"></div>
+
+  <section class="view" id="v-domov">
+    <div id="nextTables"></div>
+    <div id="homeEvents"></div>
+    <div class="card"><div class="row"><h3 data-t="lastResults">Zadnji izidi</h3><a class="small" href="#liga" data-t="toLeague">Liga →</a></div><div id="lastRes"></div></div>
+    <div class="card"><div class="row"><h3 data-t="nextTours">Naslednji turnirji NTZS</h3><a class="small" href="#turnirji" data-t="allTours">Vsi →</a></div><div id="homeTour"></div></div>
+    <div class="card"><div class="row"><h3 data-t="leagueTable">Lestvica lige</h3><a class="small" href="#liga" data-t="all">Vse →</a></div><table id="miniTable"></table></div>
+    <div id="homePost"></div>
+  </section>
+
+  <section class="view" id="v-klub">
+    <h2 data-t="w.title">Klubski zid</h2>
+    <div id="wall"></div>
+  </section>
+
+  <section class="view" id="v-liga">
+    <h2 data-t="league">Primorska liga</h2>
+    <div class="card" style="padding:8px 10px"><table id="fullTable"></table>
+      <p class="small muted" style="margin:8px 6px 4px" data-t="legend">Z:N:P = zmage, neodločeno, porazi · R = razlika v igrah · T = točke</p></div>
+    <h2 data-t="matchesH">Tekme</h2>
+    <div class="chips" id="mChips" role="group" aria-label="Filter tekem"></div>
+    <div class="card" style="padding:6px 10px"><table id="matches"></table></div>
+    <h2 data-t="playersH">Igralci</h2>
+    <div class="chips" id="pChips" role="group" aria-label="Filter igralcev"></div>
+    <div class="card" style="padding:6px 10px"><table id="players"></table></div>
+    <p class="status"><span data-t="source">Vir</span>: <a href="https://www.liga.si/pntl.html" target="_blank" rel="noopener">liga.si/pntl</a></p>
+  </section>
+
+  <section class="view" id="v-turnirji">
+    <h2 data-t="toursH">Rekreativni in veteranski turnirji</h2>
+    <div class="chips" id="tChips" role="group" aria-label="Filter turnirjev"></div>
+    <div class="card" id="tours" style="padding:4px 16px"></div>
+    <p class="status"><span data-t="source">Vir</span>: <a href="https://ntzs.si/rekreativni-veteranski-namizni-tenis/" target="_blank" rel="noopener" data-t="ntzsName">NTZS – rekreativni in veteranski NT</a> · <span data-t="entries">prijave</span>: <a href="https://ntzs.stupaevents.com/" target="_blank" rel="noopener">ntzs.stupaevents.com</a></p>
+  </section>
+
+  <section class="view" id="v-objave">
+    <div class="chips newsTabs"><a class="chip" href="#objave" data-t="newsTabs.objave">Objave</a><a class="chip" href="#top12" data-t="newsTabs.top12">Top12</a></div>
+    <h2 data-t="postsH">Objave kluba</h2>
+    <div id="posts"></div>
+    <p class="status"><span data-t="source">Vir</span>: <a href="https://www.ntk-skofije.si/objave/" target="_blank" rel="noopener">ntk-skofije.si/objave</a></p>
+  </section>
+
+  <section class="view" id="v-top12">
+    <div class="chips newsTabs"><a class="chip" href="#objave" data-t="newsTabs.objave">Objave</a><a class="chip" href="#top12" data-t="newsTabs.top12">Top12</a></div>
+    <h2 data-t="top12H">Klubska lestvica Top12</h2>
+    <p class="muted small" style="margin-top:-4px" data-t="top12Note">Lestvico po vsakem klubskem turnirju objavi predsednik kluba. Tapni sliko za povečavo.</p>
+    <div id="top12"></div>
+    <p class="status"><span data-t="source">Vir</span>: <a href="https://www.ntk-skofije.si/top12/" target="_blank" rel="noopener">ntk-skofije.si/top12</a></p>
+  </section>
+
+  <p class="status" id="stamp"></p>
+</main>
+
+<nav class="nav" aria-label="Meni">
+  <a href="#domov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-t="nav.domov">Domov</span></a>
+  <a href="#klub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><span data-t="nav.klub">Klub</span></a>
+  <a href="#liga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M12 6v12M3 12h18"/></svg><span data-t="nav.liga">Liga</span></a>
+  <a href="#turnirji"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M16 6h3a3 3 0 0 1-3 4M8 6H5a3 3 0 0 0 3 4M12 13v4M8 20h8"/></svg><span data-t="nav.turnirji">Turnirji</span></a>
+  <a href="#objave"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span data-t="nav.objave">Novice</span></a>
+</nav>
+
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script type="module" src="wall.js"></script>
+</body>
+</html>

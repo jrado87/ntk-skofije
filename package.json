@@ -1,0 +1,14 @@
+{
+  "name": "ntk-skofije-app",
+  "private": true,
+  "type": "module",
+  "description": "Klubska aplikacija NTK Škofije: Primorska liga, objave kluba in veteranski turnirji NTZS",
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "notify": "node scripts/notify.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.65.1",
+    "firebase-admin": "14.5.1"
+  }
+}

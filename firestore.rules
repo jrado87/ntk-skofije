@@ -1,0 +1,107 @@
+rules_version = '2';
+// Varnostna pravila za klubski zid NTK Škofije.
+// Prilepi v Firebase konzolo: Firestore Database → Rules → Publish.
+service cloud.firestore {
+  match /databases/{db}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function profilePath() { return /databases/$(db)/documents/members/$(request.auth.uid); }
+    function hasProfile() { return signedIn() && exists(profilePath()); }
+    function myRole() { return get(profilePath()).data.role; }
+    function myName() { return get(profilePath()).data.name; }
+    function isMember() { return hasProfile() && myRole() in ['member', 'admin']; }
+    function isAdmin() { return hasProfile() && myRole() == 'admin'; }
+    function okName(n) { return n is string && n.size() >= 2 && n.size() <= 40; }
+    function okType(t) { return t in ['uspeh', 'najava', 'sestanek', 'sprememba', 'turnir', 'drugo']; }
+    function okText(t, max) { return t is string && t.size() >= 1 && t.size() <= max; }
+    function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+
+    // Člani: vsak ustvari svoj profil kot "pending", upravitelj ga potrdi.
+    match /members/{uid} {
+      // e-naslove vidijo samo upravitelji; ostali člani vidijo le imena pri objavah
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'email', 'role', 'createdAt'])
+        && request.resource.data.role == 'pending'
+        && okName(request.resource.data.name)
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.createdAt == request.time;
+      allow update: if (signedIn() && request.auth.uid == uid
+            && changed().hasOnly(['name']) && okName(request.resource.data.name))
+        || (isAdmin() && request.auth.uid != uid
+            && changed().hasOnly(['role'])
+            && request.resource.data.role in ['pending', 'member', 'admin', 'blocked']);
+      allow delete: if isAdmin() && request.auth.uid != uid;
+    }
+
+    // Objave
+    match /posts/{pid} {
+      allow read: if isMember();
+      allow create: if isMember()
+        && request.resource.data.keys().hasOnly(['uid', 'name', 'type', 'text', 'imageId', 'eventAt', 'place', 'createdAt', 'pinned', 'reactions', 'commentCount', 'notified'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.name == myName()
+        && okType(request.resource.data.type)
+        && okText(request.resource.data.text, 2000)
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.pinned == false
+        && request.resource.data.reactions == {}
+        && request.resource.data.commentCount == 0
+        && request.resource.data.notified == false
+        && (!('imageId' in request.resource.data) || request.resource.data.imageId is string)
+        && (!('eventAt' in request.resource.data) || request.resource.data.eventAt is timestamp)
+        && (!('place' in request.resource.data) || (request.resource.data.place is string && request.resource.data.place.size() <= 100));
+      allow update: if isMember() && (
+        // avtor popravi besedilo, vrsto, datum ali kraj
+        (resource.data.uid == request.auth.uid
+          && changed().hasOnly(['text', 'type', 'eventAt', 'place'])
+          && okText(request.resource.data.text, 2000) && okType(request.resource.data.type))
+        // odziv: vsak spremeni samo svojega
+        || (changed().hasOnly(['reactions'])
+          && request.resource.data.reactions.diff(resource.data.reactions).affectedKeys().hasOnly([request.auth.uid])
+          && (!(request.auth.uid in request.resource.data.reactions)
+              || request.resource.data.reactions[request.auth.uid] in ['👍', '🏓', '🎉', '💪', '❤️']))
+        // števec komentarjev (+1 / -1)
+        || (changed().hasOnly(['commentCount'])
+          && (request.resource.data.commentCount == resource.data.commentCount + 1
+              || request.resource.data.commentCount == resource.data.commentCount - 1))
+        // upravitelj pripne ali odpne
+        || (isAdmin() && changed().hasOnly(['pinned']) && request.resource.data.pinned is bool)
+      );
+      allow delete: if isMember() && (resource.data.uid == request.auth.uid || isAdmin());
+
+      match /comments/{cid} {
+        allow read: if isMember();
+        allow create: if isMember()
+          && request.resource.data.keys().hasOnly(['uid', 'name', 'text', 'createdAt'])
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.name == myName()
+          && okText(request.resource.data.text, 1000)
+          && request.resource.data.createdAt == request.time;
+        allow delete: if isMember() && (resource.data.uid == request.auth.uid || isAdmin());
+      }
+    }
+
+    // Slike (pomanjšane v telefonu, do ~1 MB)
+    match /images/{iid} {
+      allow read: if isMember();
+      allow create: if isMember()
+        && request.resource.data.keys().hasOnly(['uid', 'data', 'createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.data is string
+        && request.resource.data.data.size() < 1000000
+        && request.resource.data.createdAt == request.time;
+      allow delete: if isMember() && (resource.data.uid == request.auth.uid || isAdmin());
+    }
+
+    // Žetoni za obvestila (bere jih samo GitHub z administratorskim ključem)
+    match /tokens/{tid} {
+      allow create, update: if signedIn()
+        && request.resource.data.keys().hasOnly(['uid', 'lang', 'updatedAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.lang in ['sl', 'it', 'en'];
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow read: if false;
+    }
+  }
+}

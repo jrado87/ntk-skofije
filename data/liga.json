@@ -1,0 +1,1372 @@
+{
+ "source": "https://www.liga.si/pntl.html",
+ "season": "2026/2027",
+ "standings": [
+  {
+   "rank": 1,
+   "team": "Škofije 1",
+   "played": 8,
+   "w": 8,
+   "d": 0,
+   "l": 0,
+   "diff": 58,
+   "gw": 69,
+   "gl": 11,
+   "pts": 16
+  },
+  {
+   "rank": 2,
+   "team": "Jadra Morje Izola",
+   "played": 7,
+   "w": 6,
+   "d": 1,
+   "l": 0,
+   "diff": 30,
+   "gw": 50,
+   "gl": 20,
+   "pts": 13
+  },
+  {
+   "rank": 3,
+   "team": "Gorica Veterani",
+   "played": 8,
+   "w": 6,
+   "d": 0,
+   "l": 2,
+   "diff": 24,
+   "gw": 52,
+   "gl": 28,
+   "pts": 12
+  },
+  {
+   "rank": 4,
+   "team": "Burja mladi",
+   "played": 8,
+   "w": 5,
+   "d": 1,
+   "l": 2,
+   "diff": 26,
+   "gw": 53,
+   "gl": 27,
+   "pts": 11
+  },
+  {
+   "rank": 5,
+   "team": "Gorica II",
+   "played": 6,
+   "w": 4,
+   "d": 1,
+   "l": 1,
+   "diff": 8,
+   "gw": 34,
+   "gl": 26,
+   "pts": 9
+  },
+  {
+   "rank": 6,
+   "team": "Postojna",
+   "played": 8,
+   "w": 4,
+   "d": 1,
+   "l": 3,
+   "diff": 6,
+   "gw": 43,
+   "gl": 37,
+   "pts": 9
+  },
+  {
+   "rank": 7,
+   "team": "Škofije 2",
+   "played": 9,
+   "w": 3,
+   "d": 0,
+   "l": 6,
+   "diff": -4,
+   "gw": 43,
+   "gl": 47,
+   "pts": 6
+  },
+  {
+   "rank": 8,
+   "team": "Kamnje",
+   "played": 8,
+   "w": 2,
+   "d": 1,
+   "l": 5,
+   "diff": -18,
+   "gw": 31,
+   "gl": 49,
+   "pts": 5
+  },
+  {
+   "rank": 9,
+   "team": "Burja veterani",
+   "played": 8,
+   "w": 1,
+   "d": 1,
+   "l": 6,
+   "diff": -28,
+   "gw": 26,
+   "gl": 54,
+   "pts": 3
+  },
+  {
+   "rank": 10,
+   "team": "GOŠ Ozeljan",
+   "played": 7,
+   "w": 0,
+   "d": 0,
+   "l": 7,
+   "diff": -56,
+   "gw": 7,
+   "gl": 63,
+   "pts": 0
+  },
+  {
+   "rank": 11,
+   "team": "Ventus",
+   "played": 7,
+   "w": 0,
+   "d": 0,
+   "l": 7,
+   "diff": -46,
+   "gw": 12,
+   "gl": 58,
+   "pts": 0
+  }
+ ],
+ "players": [
+  {
+   "rank": 1,
+   "name": "Tjaš Tence",
+   "team": "Škofije 1",
+   "w": 24,
+   "l": 0,
+   "sw": 72,
+   "sl": 9,
+   "pts": 48
+  },
+  {
+   "rank": 2,
+   "name": "Martin Čučič",
+   "team": "Kamnje",
+   "w": 17,
+   "l": 3,
+   "sw": 54,
+   "sl": 19,
+   "pts": 34
+  },
+  {
+   "rank": 3,
+   "name": "Dušan Pakovič",
+   "team": "Škofije 1",
+   "w": 16,
+   "l": 1,
+   "sw": 50,
+   "sl": 11,
+   "pts": 32
+  },
+  {
+   "rank": 4,
+   "name": "Matjaž Primc",
+   "team": "Jadra Morje Izola",
+   "w": 16,
+   "l": 2,
+   "sw": 52,
+   "sl": 13,
+   "pts": 32
+  },
+  {
+   "rank": 5,
+   "name": "Igor Varl",
+   "team": "Gorica Veterani",
+   "w": 16,
+   "l": 8,
+   "sw": 56,
+   "sl": 31,
+   "pts": 32
+  },
+  {
+   "rank": 6,
+   "name": "Vincenzo Sportello",
+   "team": "Škofije 2",
+   "w": 16,
+   "l": 11,
+   "sw": 60,
+   "sl": 41,
+   "pts": 32
+  },
+  {
+   "rank": 7,
+   "name": "Denis Premrl",
+   "team": "Burja mladi",
+   "w": 14,
+   "l": 8,
+   "sw": 50,
+   "sl": 38,
+   "pts": 28
+  },
+  {
+   "rank": 8,
+   "name": "Denis Črnilogar",
+   "team": "Burja mladi",
+   "w": 13,
+   "l": 5,
+   "sw": 42,
+   "sl": 22,
+   "pts": 26
+  },
+  {
+   "rank": 9,
+   "name": "Toni Žvokelj",
+   "team": "Burja veterani",
+   "w": 13,
+   "l": 7,
+   "sw": 48,
+   "sl": 29,
+   "pts": 26
+  },
+  {
+   "rank": 10,
+   "name": "Edi Kocjančič",
+   "team": "Škofije 1",
+   "w": 13,
+   "l": 6,
+   "sw": 44,
+   "sl": 25,
+   "pts": 26
+  },
+  {
+   "rank": 11,
+   "name": "Iztok Nadoh",
+   "team": "Postojna",
+   "w": 13,
+   "l": 7,
+   "sw": 44,
+   "sl": 27,
+   "pts": 26
+  },
+  {
+   "rank": 12,
+   "name": "Alessandro Rupil",
+   "team": "Gorica II",
+   "w": 12,
+   "l": 5,
+   "sw": 42,
+   "sl": 23,
+   "pts": 24
+  },
+  {
+   "rank": 13,
+   "name": "Alois Brandmayer",
+   "team": "Škofije 2",
+   "w": 12,
+   "l": 15,
+   "sw": 49,
+   "sl": 56,
+   "pts": 24
+  },
+  {
+   "rank": 14,
+   "name": "Slavko Pavlin",
+   "team": "Gorica II",
+   "w": 11,
+   "l": 1,
+   "sw": 35,
+   "sl": 8,
+   "pts": 22
+  },
+  {
+   "rank": 15,
+   "name": "Dejan Premrl",
+   "team": "Burja mladi",
+   "w": 11,
+   "l": 3,
+   "sw": 33,
+   "sl": 14,
+   "pts": 22
+  },
+  {
+   "rank": 16,
+   "name": "Slavko Legat",
+   "team": "Postojna",
+   "w": 11,
+   "l": 6,
+   "sw": 36,
+   "sl": 25,
+   "pts": 22
+  },
+  {
+   "rank": 17,
+   "name": "Dean Mavri",
+   "team": "Gorica Veterani",
+   "w": 10,
+   "l": 0,
+   "sw": 30,
+   "sl": 2,
+   "pts": 20
+  },
+  {
+   "rank": 18,
+   "name": "Leon Godejša",
+   "team": "Škofije 2",
+   "w": 10,
+   "l": 12,
+   "sw": 38,
+   "sl": 45,
+   "pts": 20
+  },
+  {
+   "rank": 19,
+   "name": "Samo Bezjak",
+   "team": "Jadra Morje Izola",
+   "w": 9,
+   "l": 2,
+   "sw": 28,
+   "sl": 8,
+   "pts": 18
+  },
+  {
+   "rank": 20,
+   "name": "Evgen Milost",
+   "team": "Gorica Veterani",
+   "w": 9,
+   "l": 3,
+   "sw": 31,
+   "sl": 17,
+   "pts": 18
+  },
+  {
+   "rank": 21,
+   "name": "Moreno Mogorovič",
+   "team": "Jadra Morje Izola",
+   "w": 9,
+   "l": 5,
+   "sw": 27,
+   "sl": 22,
+   "pts": 18
+  },
+  {
+   "rank": 22,
+   "name": "Iztok Kovač",
+   "team": "Burja veterani",
+   "w": 9,
+   "l": 15,
+   "sw": 39,
+   "sl": 49,
+   "pts": 18
+  },
+  {
+   "rank": 23,
+   "name": "Dušan Bažato",
+   "team": "Gorica Veterani",
+   "w": 7,
+   "l": 10,
+   "sw": 29,
+   "sl": 32,
+   "pts": 14
+  },
+  {
+   "rank": 24,
+   "name": "Karin Praček",
+   "team": "Burja mladi",
+   "w": 6,
+   "l": 2,
+   "sw": 20,
+   "sl": 8,
+   "pts": 12
+  },
+  {
+   "rank": 25,
+   "name": "Jernej Kokelj",
+   "team": "Postojna",
+   "w": 6,
+   "l": 3,
+   "sw": 20,
+   "sl": 11,
+   "pts": 12
+  },
+  {
+   "rank": 26,
+   "name": "Samuel Poljšak",
+   "team": "Ventus",
+   "w": 6,
+   "l": 14,
+   "sw": 30,
+   "sl": 48,
+   "pts": 12
+  },
+  {
+   "rank": 27,
+   "name": "Matjaž Krašna",
+   "team": "Ventus",
+   "w": 6,
+   "l": 15,
+   "sw": 23,
+   "sl": 50,
+   "pts": 12
+  },
+  {
+   "rank": 28,
+   "name": "Iztok Čehovin",
+   "team": "Škofije 1",
+   "w": 5,
+   "l": 1,
+   "sw": 17,
+   "sl": 4,
+   "pts": 10
+  },
+  {
+   "rank": 29,
+   "name": "Matjaž Šmajgl",
+   "team": "Jadra Morje Izola",
+   "w": 5,
+   "l": 3,
+   "sw": 17,
+   "sl": 12,
+   "pts": 10
+  },
+  {
+   "rank": 30,
+   "name": "Jure Makovec",
+   "team": "Burja mladi",
+   "w": 5,
+   "l": 5,
+   "sw": 18,
+   "sl": 18,
+   "pts": 10
+  },
+  {
+   "rank": 31,
+   "name": "Jasna Šebjanič Pupis",
+   "team": "Postojna",
+   "w": 5,
+   "l": 6,
+   "sw": 19,
+   "sl": 20,
+   "pts": 10
+  },
+  {
+   "rank": 32,
+   "name": "Evgen Nabergoj",
+   "team": "Kamnje",
+   "w": 5,
+   "l": 15,
+   "sw": 20,
+   "sl": 50,
+   "pts": 10
+  },
+  {
+   "rank": 33,
+   "name": "Martin Curk",
+   "team": "Kamnje",
+   "w": 4,
+   "l": 14,
+   "sw": 18,
+   "sl": 44,
+   "pts": 8
+  },
+  {
+   "rank": 34,
+   "name": "Kristian Ludvik",
+   "team": "Jadra Morje Izola",
+   "w": 3,
+   "l": 0,
+   "sw": 9,
+   "sl": 0,
+   "pts": 6
+  },
+  {
+   "rank": 35,
+   "name": "Zdenko Lipovec",
+   "team": "Škofije 1",
+   "w": 3,
+   "l": 1,
+   "sw": 10,
+   "sl": 7,
+   "pts": 6
+  },
+  {
+   "rank": 36,
+   "name": "Jure Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 3,
+   "l": 5,
+   "sw": 11,
+   "sl": 16,
+   "pts": 6
+  },
+  {
+   "rank": 37,
+   "name": "Milan Žižmond",
+   "team": "Gorica Veterani",
+   "w": 3,
+   "l": 6,
+   "sw": 15,
+   "sl": 22,
+   "pts": 6
+  },
+  {
+   "rank": 38,
+   "name": "Jordan Jakin",
+   "team": "Gorica II",
+   "w": 3,
+   "l": 7,
+   "sw": 12,
+   "sl": 22,
+   "pts": 6
+  },
+  {
+   "rank": 39,
+   "name": "Vlado Kolenko",
+   "team": "Burja veterani",
+   "w": 3,
+   "l": 12,
+   "sw": 14,
+   "sl": 38,
+   "pts": 6
+  },
+  {
+   "rank": 40,
+   "name": "Jan Radovac",
+   "team": "Škofije 2",
+   "w": 2,
+   "l": 3,
+   "sw": 6,
+   "sl": 10,
+   "pts": 4
+  },
+  {
+   "rank": 41,
+   "name": "Stane Glažar",
+   "team": "Postojna",
+   "w": 2,
+   "l": 4,
+   "sw": 9,
+   "sl": 14,
+   "pts": 4
+  },
+  {
+   "rank": 42,
+   "name": "Zdenko Čargo",
+   "team": "Gorica II",
+   "w": 2,
+   "l": 4,
+   "sw": 8,
+   "sl": 14,
+   "pts": 4
+  },
+  {
+   "rank": 43,
+   "name": "Peter Vodopivec",
+   "team": "Kamnje",
+   "w": 2,
+   "l": 12,
+   "sw": 8,
+   "sl": 38,
+   "pts": 4
+  },
+  {
+   "rank": 44,
+   "name": "Evgen Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 2,
+   "l": 14,
+   "sw": 11,
+   "sl": 43,
+   "pts": 4
+  },
+  {
+   "rank": 45,
+   "name": "Miha Režun",
+   "team": "Jadra Morje Izola",
+   "w": 1,
+   "l": 2,
+   "sw": 5,
+   "sl": 6,
+   "pts": 2
+  },
+  {
+   "rank": 46,
+   "name": "Mitja Gašperič",
+   "team": "Jadra Morje Izola",
+   "w": 1,
+   "l": 2,
+   "sw": 4,
+   "sl": 6,
+   "pts": 2
+  },
+  {
+   "rank": 47,
+   "name": "Vincent Cergolj",
+   "team": "Jadra Morje Izola",
+   "w": 1,
+   "l": 2,
+   "sw": 3,
+   "sl": 7,
+   "pts": 2
+  },
+  {
+   "rank": 48,
+   "name": "Andrej Masilo",
+   "team": "Burja veterani",
+   "w": 1,
+   "l": 6,
+   "sw": 3,
+   "sl": 19,
+   "pts": 2
+  },
+  {
+   "rank": 49,
+   "name": "Tadej Kenda",
+   "team": "Gorica II",
+   "w": 1,
+   "l": 8,
+   "sw": 4,
+   "sl": 24,
+   "pts": 2
+  },
+  {
+   "rank": 50,
+   "name": "Gorazd Nastran",
+   "team": "Postojna",
+   "w": 1,
+   "l": 8,
+   "sw": 5,
+   "sl": 25,
+   "pts": 2
+  },
+  {
+   "rank": 51,
+   "name": "Talite Barrile",
+   "team": "Škofije 1",
+   "w": 0,
+   "l": 2,
+   "sw": 0,
+   "sl": 6,
+   "pts": 0
+  },
+  {
+   "rank": 52,
+   "name": "Tadija Petrovič",
+   "team": "Burja veterani",
+   "w": 0,
+   "l": 6,
+   "sw": 1,
+   "sl": 18,
+   "pts": 0
+  },
+  {
+   "rank": 53,
+   "name": "Gregor Leban",
+   "team": "GOŠ Ozeljan",
+   "w": 0,
+   "l": 8,
+   "sw": 4,
+   "sl": 24,
+   "pts": 0
+  },
+  {
+   "rank": 54,
+   "name": "Kruno Vitkovič",
+   "team": "Ventus",
+   "w": 0,
+   "l": 9,
+   "sw": 2,
+   "sl": 27,
+   "pts": 0
+  },
+  {
+   "rank": 55,
+   "name": "Tomaž Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 0,
+   "l": 13,
+   "sw": 1,
+   "sl": 39,
+   "pts": 0
+  },
+  {
+   "rank": 56,
+   "name": "Boštjan Žgavc",
+   "team": "Ventus",
+   "w": 0,
+   "l": 13,
+   "sw": 0,
+   "sl": 39,
+   "pts": 0
+  },
+  {
+   "rank": 57,
+   "name": "Aleksander Mervič",
+   "team": "GOŠ Ozeljan",
+   "w": 0,
+   "l": 18,
+   "sw": 13,
+   "sl": 54,
+   "pts": 0
+  }
+ ],
+ "matches": [
+  {
+   "round": 1,
+   "home": "Ventus",
+   "away": "Gorica Veterani",
+   "time": "19:00",
+   "hs": 1,
+   "as": 9,
+   "date": "2026-10-05T19:00",
+   "bye": false
+  },
+  {
+   "round": 1,
+   "home": "Jadra Morje Izola",
+   "away": "GOŠ Ozeljan",
+   "time": "20:15",
+   "hs": 9,
+   "as": 1,
+   "date": "2026-10-06T20:15",
+   "bye": false
+  },
+  {
+   "round": 1,
+   "home": "Kamnje",
+   "away": "Ni Ekipe",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2026-10-07T18:30",
+   "bye": true
+  },
+  {
+   "round": 1,
+   "home": "Burja mladi",
+   "away": "Škofije 2",
+   "time": "18:30",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-10-07T18:30",
+   "bye": false
+  },
+  {
+   "round": 1,
+   "home": "Škofije 1",
+   "away": "Burja veterani",
+   "time": "19:15",
+   "hs": 9,
+   "as": 1,
+   "date": "2026-10-07T19:15",
+   "bye": false
+  },
+  {
+   "round": 1,
+   "home": "Gorica II",
+   "away": "Postojna",
+   "time": "20:00",
+   "hs": 7,
+   "as": 3,
+   "date": "2026-10-07T20:00",
+   "bye": false
+  },
+  {
+   "round": 2,
+   "home": "Postojna",
+   "away": "Ventus",
+   "time": "18:00",
+   "hs": 7,
+   "as": 3,
+   "date": "2026-10-13T18:00",
+   "bye": false
+  },
+  {
+   "round": 2,
+   "home": "Kamnje",
+   "away": "Burja mladi",
+   "time": "18:30",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-10-14T18:30",
+   "bye": false
+  },
+  {
+   "round": 2,
+   "home": "Burja veterani",
+   "away": "Jadra Morje Izola",
+   "time": "18:30",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-10-14T18:30",
+   "bye": false
+  },
+  {
+   "round": 2,
+   "home": "GOŠ Ozeljan",
+   "away": "Ni Ekipe",
+   "time": "19:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-10-14T19:00",
+   "bye": true
+  },
+  {
+   "round": 2,
+   "home": "Škofije 2",
+   "away": "Gorica II",
+   "time": "19:15",
+   "hs": 3,
+   "as": 7,
+   "date": "2026-10-14T19:15",
+   "bye": false
+  },
+  {
+   "round": 2,
+   "home": "Gorica Veterani",
+   "away": "Škofije 1",
+   "time": "20:00",
+   "hs": 1,
+   "as": 9,
+   "date": "2026-10-14T20:00",
+   "bye": false
+  },
+  {
+   "round": 3,
+   "home": "Ventus",
+   "away": "Škofije 2",
+   "time": "19:00",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-11-02T19:00",
+   "bye": false
+  },
+  {
+   "round": 3,
+   "home": "Jadra Morje Izola",
+   "away": "Gorica Veterani",
+   "time": "20:15",
+   "hs": 7,
+   "as": 3,
+   "date": "2026-10-20T20:15",
+   "bye": false
+  },
+  {
+   "round": 3,
+   "home": "Burja mladi",
+   "away": "Ni Ekipe",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2026-10-21T18:30",
+   "bye": true
+  },
+  {
+   "round": 3,
+   "home": "GOŠ Ozeljan",
+   "away": "Burja veterani",
+   "time": "19:00",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-10-21T19:00",
+   "bye": false
+  },
+  {
+   "round": 3,
+   "home": "Škofije 1",
+   "away": "Postojna",
+   "time": "19:15",
+   "hs": 8,
+   "as": 2,
+   "date": "2026-10-21T19:15",
+   "bye": false
+  },
+  {
+   "round": 3,
+   "home": "Gorica II",
+   "away": "Kamnje",
+   "time": "20:00",
+   "hs": 7,
+   "as": 3,
+   "date": "2026-10-21T20:00",
+   "bye": false
+  },
+  {
+   "round": 4,
+   "home": "Postojna",
+   "away": "Jadra Morje Izola",
+   "time": "18:00",
+   "hs": 5,
+   "as": 5,
+   "date": "2026-11-03T18:00",
+   "bye": false
+  },
+  {
+   "round": 4,
+   "home": "Kamnje",
+   "away": "Ventus",
+   "time": "18:30",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-11-04T18:30",
+   "bye": false
+  },
+  {
+   "round": 4,
+   "home": "Burja mladi",
+   "away": "Gorica II",
+   "time": "18:30",
+   "hs": 5,
+   "as": 5,
+   "date": "2026-11-11T18:30",
+   "bye": false
+  },
+  {
+   "round": 4,
+   "home": "Burja veterani",
+   "away": "Ni Ekipe",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2026-11-04T18:30",
+   "bye": true
+  },
+  {
+   "round": 4,
+   "home": "Škofije 2",
+   "away": "Škofije 1",
+   "time": "19:15",
+   "hs": 3,
+   "as": 7,
+   "date": "2026-11-04T19:15",
+   "bye": false
+  },
+  {
+   "round": 4,
+   "home": "Gorica Veterani",
+   "away": "GOŠ Ozeljan",
+   "time": "20:00",
+   "hs": 9,
+   "as": 1,
+   "date": "2026-11-04T20:00",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "Ventus",
+   "away": "Burja mladi",
+   "time": "19:00",
+   "hs": 0,
+   "as": 10,
+   "date": "2026-11-09T19:00",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "Jadra Morje Izola",
+   "away": "Škofije 2",
+   "time": "20:15",
+   "hs": 7,
+   "as": 3,
+   "date": "2026-11-10T20:15",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "Burja veterani",
+   "away": "Gorica Veterani",
+   "time": "18:30",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-11-11T18:30",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "GOŠ Ozeljan",
+   "away": "Postojna",
+   "time": "19:00",
+   "hs": 0,
+   "as": 10,
+   "date": "2026-11-11T19:00",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "Škofije 1",
+   "away": "Kamnje",
+   "time": "19:15",
+   "hs": 8,
+   "as": 2,
+   "date": "2026-11-11T19:15",
+   "bye": false
+  },
+  {
+   "round": 5,
+   "home": "Gorica II",
+   "away": "Ni Ekipe",
+   "time": "20:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-11-11T20:00",
+   "bye": true
+  },
+  {
+   "round": 6,
+   "home": "Postojna",
+   "away": "Burja veterani",
+   "time": "18:00",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-11-17T18:00",
+   "bye": false
+  },
+  {
+   "round": 6,
+   "home": "Kamnje",
+   "away": "Jadra Morje Izola",
+   "time": "18:30",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-11-18T18:30",
+   "bye": false
+  },
+  {
+   "round": 6,
+   "home": "Burja mladi",
+   "away": "Škofije 1",
+   "time": "18:30",
+   "hs": 2,
+   "as": 8,
+   "date": "2026-11-18T18:30",
+   "bye": false
+  },
+  {
+   "round": 6,
+   "home": "Škofije 2",
+   "away": "GOŠ Ozeljan",
+   "time": "19:15",
+   "hs": 8,
+   "as": 2,
+   "date": "2026-11-18T19:15",
+   "bye": false
+  },
+  {
+   "round": 6,
+   "home": "Gorica II",
+   "away": "Ventus",
+   "time": "20:00",
+   "hs": 8,
+   "as": 2,
+   "date": "2026-11-18T20:00",
+   "bye": false
+  },
+  {
+   "round": 6,
+   "home": "Gorica Veterani",
+   "away": "Ni Ekipe",
+   "time": "20:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-11-18T20:00",
+   "bye": true
+  },
+  {
+   "round": 7,
+   "home": "Ventus",
+   "away": "Ni Ekipe",
+   "time": "19:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-11-23T19:00",
+   "bye": true
+  },
+  {
+   "round": 7,
+   "home": "Jadra Morje Izola",
+   "away": "Burja mladi",
+   "time": "20:15",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-11-24T20:15",
+   "bye": false
+  },
+  {
+   "round": 7,
+   "home": "Burja veterani",
+   "away": "Škofije 2",
+   "time": "18:30",
+   "hs": 3,
+   "as": 7,
+   "date": "2026-11-25T18:30",
+   "bye": false
+  },
+  {
+   "round": 7,
+   "home": "GOŠ Ozeljan",
+   "away": "Kamnje",
+   "time": "19:00",
+   "hs": 0,
+   "as": 10,
+   "date": "2026-11-25T19:00",
+   "bye": false
+  },
+  {
+   "round": 7,
+   "home": "Škofije 1",
+   "away": "Gorica II",
+   "time": "19:15",
+   "hs": 10,
+   "as": 0,
+   "date": "2026-11-25T19:15",
+   "bye": false
+  },
+  {
+   "round": 7,
+   "home": "Gorica Veterani",
+   "away": "Postojna",
+   "time": "20:00",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-11-24T20:00",
+   "bye": false
+  },
+  {
+   "round": 8,
+   "home": "Ventus",
+   "away": "Škofije 1",
+   "time": "19:00",
+   "hs": 0,
+   "as": 10,
+   "date": "2026-11-30T19:00",
+   "bye": false
+  },
+  {
+   "round": 8,
+   "home": "Postojna",
+   "away": "Ni Ekipe",
+   "time": "18:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-01T18:00",
+   "bye": true
+  },
+  {
+   "round": 8,
+   "home": "Kamnje",
+   "away": "Burja veterani",
+   "time": "18:30",
+   "hs": 5,
+   "as": 5,
+   "date": "2026-12-02T18:30",
+   "bye": false
+  },
+  {
+   "round": 8,
+   "home": "Burja mladi",
+   "away": "GOŠ Ozeljan",
+   "time": "18:30",
+   "hs": 9,
+   "as": 1,
+   "date": "2026-12-02T18:30",
+   "bye": false
+  },
+  {
+   "round": 8,
+   "home": "Škofije 2",
+   "away": "Gorica Veterani",
+   "time": "19:15",
+   "hs": 3,
+   "as": 7,
+   "date": "2026-12-02T19:15",
+   "bye": false
+  },
+  {
+   "round": 8,
+   "home": "Gorica II",
+   "away": "Jadra Morje Izola",
+   "time": "20:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-02T20:00",
+   "bye": false
+  },
+  {
+   "round": 9,
+   "home": "Postojna",
+   "away": "Škofije 2",
+   "time": "18:00",
+   "hs": 6,
+   "as": 4,
+   "date": "2026-12-08T18:00",
+   "bye": false
+  },
+  {
+   "round": 9,
+   "home": "Jadra Morje Izola",
+   "away": "Ventus",
+   "time": "20:15",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-08T20:15",
+   "bye": false
+  },
+  {
+   "round": 9,
+   "home": "Burja veterani",
+   "away": "Burja mladi",
+   "time": "18:30",
+   "hs": 1,
+   "as": 9,
+   "date": "2026-12-09T18:30",
+   "bye": false
+  },
+  {
+   "round": 9,
+   "home": "GOŠ Ozeljan",
+   "away": "Gorica II",
+   "time": "19:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-09T19:00",
+   "bye": false
+  },
+  {
+   "round": 9,
+   "home": "Škofije 1",
+   "away": "Ni Ekipe",
+   "time": "19:15",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-09T19:15",
+   "bye": true
+  },
+  {
+   "round": 9,
+   "home": "Gorica Veterani",
+   "away": "Kamnje",
+   "time": "20:00",
+   "hs": 9,
+   "as": 1,
+   "date": "2026-12-09T20:00",
+   "bye": false
+  },
+  {
+   "round": 10,
+   "home": "Ventus",
+   "away": "GOŠ Ozeljan",
+   "time": "19:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-14T19:00",
+   "bye": false
+  },
+  {
+   "round": 10,
+   "home": "Kamnje",
+   "away": "Postojna",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-16T18:30",
+   "bye": false
+  },
+  {
+   "round": 10,
+   "home": "Burja mladi",
+   "away": "Gorica Veterani",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-16T18:30",
+   "bye": false
+  },
+  {
+   "round": 10,
+   "home": "Škofije 2",
+   "away": "Ni Ekipe",
+   "time": "19:15",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-16T19:15",
+   "bye": true
+  },
+  {
+   "round": 10,
+   "home": "Škofije 1",
+   "away": "Jadra Morje Izola",
+   "time": "19:15",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-16T19:15",
+   "bye": false
+  },
+  {
+   "round": 10,
+   "home": "Gorica II",
+   "away": "Burja veterani",
+   "time": "20:00",
+   "hs": null,
+   "as": null,
+   "date": "2026-12-16T20:00",
+   "bye": false
+  },
+  {
+   "round": 11,
+   "home": "Postojna",
+   "away": "Burja mladi",
+   "time": "18:00",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-05T18:00",
+   "bye": false
+  },
+  {
+   "round": 11,
+   "home": "Jadra Morje Izola",
+   "away": "Ni Ekipe",
+   "time": "20:15",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-05T20:15",
+   "bye": true
+  },
+  {
+   "round": 11,
+   "home": "Burja veterani",
+   "away": "Ventus",
+   "time": "18:30",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-06T18:30",
+   "bye": false
+  },
+  {
+   "round": 11,
+   "home": "GOŠ Ozeljan",
+   "away": "Škofije 1",
+   "time": "19:00",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-06T19:00",
+   "bye": false
+  },
+  {
+   "round": 11,
+   "home": "Škofije 2",
+   "away": "Kamnje",
+   "time": "19:15",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-06T19:15",
+   "bye": false
+  },
+  {
+   "round": 11,
+   "home": "Gorica Veterani",
+   "away": "Gorica II",
+   "time": "20:00",
+   "hs": null,
+   "as": null,
+   "date": "2027-01-06T20:00",
+   "bye": false
+  }
+ ]
+}

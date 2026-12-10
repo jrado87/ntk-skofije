@@ -1,0 +1,332 @@
+{
+ "source": "https://ntzs.si/rekreativni-veteranski-namizni-tenis/",
+ "seasons": [
+  {
+   "season": "2026/2027",
+   "events": [
+    {
+     "date": "2027-06-28",
+     "endDate": "2027-07-03",
+     "weekday": null,
+     "place": "Riga (Latvija)",
+     "title": "Evropsko veteransko prvenstvo v namiznem tenisu",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-04-17",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Maribor",
+     "title": "Odprto prvenstvo Maribora za rekreativce in veterane",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/Odprto_prvenstvo_Maribora-2027.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/Odprto_prvenstvo_Maribora-2027.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2027-04-10",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Kidričevo",
+     "title": "Državno prvenstvo Republike Slovenije za veterane in rekreativce",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-04-03",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Dobravlje/Ajdovščina",
+     "title": "7. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-03-13",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Velenje",
+     "title": "6. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-02-27",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Čatež",
+     "title": "Tradicionalni mednarodni rekreativni turnir – Terme Čatež",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-02-20",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Trbovlje",
+     "title": "5. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": null,
+     "rezultati": null,
+     "links": []
+    },
+    {
+     "date": "2027-02-07",
+     "endDate": null,
+     "weekday": "nedelja",
+     "place": "Črnomelj",
+     "title": "18. Memorialni turnir Rajko Trempus",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/Crnomelj-2027-Vabilo-popravek.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/Crnomelj-2027-Vabilo-popravek.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2027-02-06",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Topolšica",
+     "title": "Tradicionalni mednarodni Menihov in Leberjev memorial",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/27.-MENIHOV-MEMORIAL-IN-4.-MEMORIAL-TONETA-LEBERJA-V-NT.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/27.-MENIHOV-MEMORIAL-IN-4.-MEMORIAL-TONETA-LEBERJA-V-NT.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2027-01-16",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Zagorje ob Savi",
+     "title": "4. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/Razpis-turnir-NT-Zagorje-2026-27.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/Razpis-turnir-NT-Zagorje-2026-27.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-20",
+     "endDate": null,
+     "weekday": "nedelja",
+     "place": "Kozje",
+     "title": "23. Božično novoletni turnir za rekreativce",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/Razpis-NT-Bozicno-novoletni-turnir-Kozje2026.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/Razpis-NT-Bozicno-novoletni-turnir-Kozje2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Ravne na Koroškem",
+     "title": "3. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/3.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-RAVNE.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/3.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-RAVNE.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-12-05",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Hrastnik",
+     "title": "20. rekreativni turnir Sveta Barbara 2026",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/Sv.-Barbara-dec.-2026-Vabilo-1.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/Rezultati-20.-Sv.Barbara-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/Sv.-Barbara-dec.-2026-Vabilo-1.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/Rezultati-20.-Sv.Barbara-2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-28",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Rogaška Slatina",
+     "title": "Mednarodni rekreativni turnir – Crystal Cup 2026",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/CRYSTAL-CUP-Rogaska-2026.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/REZULTATI-ROGASKA-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/CRYSTAL-CUP-Rogaska-2026.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/REZULTATI-ROGASKA-2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-22",
+     "endDate": null,
+     "weekday": "nedelja",
+     "place": "Metlika",
+     "title": "Mednarodni turnir v namiznem tenisu Metlika 2026",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/razpis-Metlika-plakat_turnir_2026.jpg",
+     "rezultati": "https://ntzs.si/wp-content/uploads/Rezultati-Metlika-11-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/razpis-Metlika-plakat_turnir_2026.jpg"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/Rezultati-Metlika-11-2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-21",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Izola",
+     "title": "2. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/2.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-IZOLA.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/lestvica-2-2627.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/2.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-IZOLA.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/lestvica-2-2627.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-31",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Semič",
+     "title": "3. Tradicionalni turnir ob prazniku občine Semič",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/TURNIR-NAMIZNI-TENIS-SEMIC-RAZPIS-2026.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/REZULTATI-SEMIC-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/TURNIR-NAMIZNI-TENIS-SEMIC-RAZPIS-2026.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/REZULTATI-SEMIC-2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-25",
+     "endDate": null,
+     "weekday": "nedelja",
+     "place": "Ljutomer",
+     "title": "Tradicionalni mednarodni turnir Ljutomer 2026",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/MED_TUR_LJUTOMER_2026-1.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/rezultati-med-tur-ljutomer-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/MED_TUR_LJUTOMER_2026-1.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/rezultati-med-tur-ljutomer-2026.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-24",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Ljutomer",
+     "title": "1. Turnir za jakostno lestvico",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/1.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-LJUTOMER-1.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/lestvica-1-2627.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/1.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-LJUTOMER-1.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/lestvica-1-2627.pdf"
+      }
+     ]
+    },
+    {
+     "date": "2026-09-26",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Voklo",
+     "title": "Memorial Janez Muzik",
+     "head": "",
+     "razpis": "https://ntzs.si/wp-content/uploads/memorial-muzik-2026-1.pdf",
+     "rezultati": "https://ntzs.si/wp-content/uploads/rezultati-mem-muzik-2026.pdf",
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/memorial-muzik-2026-1.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/rezultati-mem-muzik-2026.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
