@@ -82,20 +82,42 @@ async function start() {
   function render() {
     const t = T();
     if (!S.user) {
+      const reg = S.authMode === 'register';
       box.innerHTML = `<div class="card"><h3>${esc(t.loginH)}</h3><p class="muted">${esc(t.loginP)}</p>
-        <form id="fMail" class="stackf"><input id="mail" type="email" autocomplete="email" placeholder="${esc(t.email)}" required><button class="btn pri" id="mailBtn">${esc(t.send)}</button></form>
-        <p class="small" id="mailMsg" role="status">${S.sentTo ? esc(t.sent(S.sentTo)) : ''}</p>
-        <details ${S.sentTo ? 'open' : ''}><summary class="small">${esc(t.pasteP)}</summary><form id="fPaste" class="stackf" style="margin-top:8px"><input id="paste" type="url" inputmode="url" placeholder="https://…"><button class="btn">${esc(t.pasteBtn)}</button></form></details></div>`;
-      $('fMail').onsubmit = async e => {
-        e.preventDefault();
-        const email = $('mail').value.trim(); $('mailBtn').disabled = true;
-        try {
-          await A.sendSignInLinkToEmail(auth, email, { url: linkUrl, handleCodeInApp: true });
-          try { localStorage.setItem('ntk:email', email); } catch {}
-          S.sentTo = email; render();
-        } catch (err) { console.warn(err); $('mailMsg').textContent = t.error; $('mailBtn').disabled = false; }
+        <div class="chips" id="aTabs"><button class="chip" data-v="login" aria-pressed="${!reg}">${esc(t.tabLogin)}</button><button class="chip" data-v="register" aria-pressed="${reg}">${esc(t.tabRegister)}</button></div>
+        <form id="fAuth" class="stackcol">
+          <input id="mail" type="email" autocomplete="email" placeholder="${esc(t.email)}" required value="${esc(S.lastEmail || '')}">
+          <input id="pass" type="password" autocomplete="${reg ? 'new-password' : 'current-password'}" placeholder="${esc(reg ? t.passwordNew : t.password)}" minlength="6" required>
+          <button class="btn pri" id="authBtn">${esc(reg ? t.registerBtn : t.loginBtn)}</button>
+        </form>
+        ${reg ? '' : `<button class="linkbtn" id="forgot">${esc(t.forgot)}</button>`}
+        <p class="small" id="mailMsg" role="status">${esc(S.authMsg || '')}</p></div>`;
+      $('aTabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.lastEmail = $('mail').value.trim(); S.authMode = b.dataset.v; S.authMsg = ''; render(); };
+      const errText = err => {
+        const c = (err && err.code) || '';
+        if (/invalid-credential|wrong-password|user-not-found|invalid-login/.test(c)) return t.errWrong;
+        if (/email-already-in-use/.test(c)) return t.errExists;
+        if (/weak-password/.test(c)) return t.errWeak;
+        if (/invalid-email/.test(c)) return t.errEmail;
+        if (/too-many-requests/.test(c)) return t.errMany;
+        return t.error;
       };
-      $('fPaste').onsubmit = async e => { e.preventDefault(); try { if (!(await finishLink($('paste').value.trim()))) throw 0; } catch { $('mailMsg').textContent = t.error; } };
+      $('fAuth').onsubmit = async e => {
+        e.preventDefault();
+        const email = $('mail').value.trim(), pass = $('pass').value;
+        S.lastEmail = email; $('authBtn').disabled = true;
+        try {
+          if (reg) await A.createUserWithEmailAndPassword(auth, email, pass);
+          else await A.signInWithEmailAndPassword(auth, email, pass);
+          S.authMsg = ''; S.authMode = 'login';
+        } catch (err) { console.warn(err); $('mailMsg').textContent = errText(err); $('authBtn').disabled = false; }
+      };
+      if ($('forgot')) $('forgot').onclick = async () => {
+        const email = $('mail').value.trim();
+        if (!email) { $('mail').focus(); $('mailMsg').textContent = t.errEmail; return; }
+        try { await A.sendPasswordResetEmail(auth, email); $('mailMsg').textContent = t.resetSent(email); }
+        catch (err) { console.warn(err); $('mailMsg').textContent = errText(err); }
+      };
       $('homeEvents').innerHTML = '';
       return;
     }

@@ -35,7 +35,7 @@ Zid uporablja Googlov Firebase v brezplačnem paketu **Spark**. Bančna kartica 
 1. Na [console.firebase.google.com](https://console.firebase.google.com) klikni **Create a project**, ga poimenuj `ntk-skofije` in izklopi Google Analytics.
 
 **B. Prijava s povezavo po e-pošti**
-2. Odpri **Build → Authentication → Get started → Sign-in method → Email/Password**. Vklopi **Email/Password** in **Email link (passwordless sign-in)** ter klikni **Save**.
+2. Odpri **Security → Authentication → Get started → Sign-in method → Email/Password**. Vklopi **Email/Password** in klikni **Save**. (Prijava s povezavo po e-pošti ni potrebna, ker je v brezplačnem paketu omejena na 5 e-poštnih sporočil na dan.)
 3. Odpri **Authentication → Settings → Authorized domains → Add domain** in vpiši `TVOJE-IME.github.io`.
 
 **C. Baza in varnostna pravila**
@@ -53,13 +53,12 @@ Zid uporablja Googlov Firebase v brezplačnem paketu **Spark**. Bančna kartica 
 11. Naloga **Obvestila za klubski zid** odslej vsakih ~10 minut pošlje obvestila o novih objavah. GitHub lahko pri tem zamudi nekaj minut.
 
 **F. Prvi upravitelj (ti)**
-12. Odpri aplikacijo, pojdi na zavihek **Klub**, vpiši svoj e-naslov in klikni povezavo v e-pošti. Vpiši ime.
+12. Odpri aplikacijo, pojdi na zavihek **Klub** → **Nova registracija**, vpiši e-naslov in geslo, nato ime.
 13. V Firebase konzoli odpri **Firestore Database → members →** tvoj zapis. Polje `role` spremeni iz `pending` v **`admin`**.
 14. Od zdaj nove člane potrjuješ kar v aplikaciji (Klub → *Upravljanje članov → Potrdi*). Upravitelj lahko briše in pripenja objave.
 
 ## Kako zid deluje za člane
-- **Prijava:** član vpiše e-naslov in v pošti klikne povezavo. Gesla ni.
-  - **iPhone z nameščeno aplikacijo:** povezava iz pošte se odpre v Safariju. Zato jo dolgo pritisni, izberi *Kopiraj* in jo v aplikaciji prilepi v polje *»Uporabljaš nameščeno aplikacijo na iPhonu?«*.
+- **Prijava:** član se prvič registrira z e-naslovom in geslom (zavihek *Nova registracija*), nato se samo prijavi. Pri pozabljenem geslu tapne *Pozabljeno geslo?* in dobi povezavo po e-pošti.
 - Ob prvi prijavi član vpiše ime in počaka, da ga upravitelj potrdi.
 - **Obvestila:** v zavihku Klub član tapne *Vklopi obvestila*. Na iPhonu to deluje šele, ko je aplikacija dodana na začetni zaslon (iOS 16.4 ali novejši).
 - Slike se pred pošiljanjem pomanjšajo v telefonu, zato je klubski paket še vedno brezplačen.
