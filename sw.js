@@ -1,10 +1,10 @@
 // Service worker: aplikacija se odpre tudi brez povezave, prikazuje obvestila.
 // Ob spremembi index.html/app.js/wall.js povečaj VERSION.
-const VERSION = 'ntk-v5';
+const VERSION = 'ntk-v6';
 const SHELL = ['./', 'index.html', 'app.js', 'i18n.js', 'config.js', 'wall.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-64.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
@@ -15,12 +15,12 @@ self.addEventListener('fetch', e => {
   // podatki: najprej splet, ob napaki shranjena kopija
   if (url.pathname.includes('/data/')) {
     const key = url.origin + url.pathname;
-    e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(VERSION).then(ca => ca.put(key, c)); return r; })
+    e.respondWith(fetch(e.request, { cache: 'no-store' }).then(r => { const c = r.clone(); caches.open(VERSION).then(ca => ca.put(key, c)); return r; })
       .catch(() => caches.match(key)));
     return;
   }
   // ogrodje: najprej splet (da so popravki takoj vidni), sicer predpomnilnik
-  e.respondWith(fetch(e.request).then(r => { if (r.ok) { const c = r.clone(); caches.open(VERSION).then(ca => ca.put(e.request, c)); } return r; })
+  e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => { if (r.ok) { const c = r.clone(); caches.open(VERSION).then(ca => ca.put(e.request, c)); } return r; })
     .catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
 });
 
