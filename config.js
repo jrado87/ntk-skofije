@@ -1,13 +1,11 @@
-// Nastavitve klubskega zidu (Firebase). Vrednosti prekopiraš iz Firebase konzole:
-// Project settings → General → Your apps → Web app → "SDK setup and configuration" → Config.
-// Ti podatki niso skrivnost: dostop varujejo pravila v firestore.rules.
+// Nastavitve klubskega zidu (Firebase).
 window.NTK_FIREBASE = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyD5toMn45KTNTaTXQE3VZwIywG8XGSA860",
+  authDomain: "ntk-skofije.firebaseapp.com",
+  projectId: "ntk-skofije",
+  storageBucket: "ntk-skofije.firebasestorage.app",
+  messagingSenderId: "311297445097",
+  appId: "1:311297445097:web:93641477c0da7f842eb478"
 };
-// Project settings → Cloud Messaging → Web Push certificates → "Key pair" (javni ključ).
+// Ključ za obvestila (korak E) – vpišemo v naslednjem koraku.
 window.NTK_VAPID_KEY = "";
