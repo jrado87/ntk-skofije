@@ -1,0 +1,5591 @@
+{
+ "source": "https://www.liga.si/pntl.html",
+ "games": {
+  "17673": {
+   "id": 17673,
+   "round": 1,
+   "date": "2026-10-07T18:30",
+   "home": "Burja mladi",
+   "away": "Škofije 2",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Denis Premrl",
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": true
+    }
+   ]
+  },
+  "17674": {
+   "id": 17674,
+   "round": 1,
+   "date": "2026-10-07T20:00",
+   "home": "Gorica II",
+   "away": "Postojna",
+   "hs": 7,
+   "as": 3,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Zdenko Čargo"
+     ],
+     "v": [
+      "Stane Glažar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Gorazd Nastran"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Gorazd Nastran"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Pavlin",
+      "Zdenko Čargo"
+     ],
+     "v": [
+      "Iztok Nadoh",
+      "Stane Glažar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": true
+    }
+   ]
+  },
+  "17680": {
+   "id": 17680,
+   "round": 1,
+   "date": "2026-10-05T19:00",
+   "home": "Ventus",
+   "away": "Gorica Veterani",
+   "hs": 1,
+   "as": 9,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Milan Žižmond"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Matjaž Krašna",
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17681": {
+   "id": 17681,
+   "round": 1,
+   "date": "2026-10-07T19:15",
+   "home": "Škofije 1",
+   "away": "Burja veterani",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Talite Barrile"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Andrej Masilo"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Zdenko Lipovec"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Dušan Pakovič",
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Toni Žvokelj",
+      "Andrej Masilo"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": true
+    }
+   ]
+  },
+  "17682": {
+   "id": 17682,
+   "round": 1,
+   "date": "2026-10-06T20:15",
+   "home": "Jadra Morje Izola",
+   "away": "GOŠ Ozeljan",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Matjaž Šmajgl"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Mitja Gašperič"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Moreno Mogorovič"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vincent Cergolj"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Matjaž Šmajgl"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Moreno Mogorovič"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vincent Cergolj"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Moreno Mogorovič"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Matjaž Šmajgl"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Moreno Mogorovič",
+      "Vincent Cergolj"
+     ],
+     "v": [
+      "Aleksander Mervič",
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17684": {
+   "id": 17684,
+   "round": 2,
+   "date": "2026-10-14T18:30",
+   "home": "Burja veterani",
+   "away": "Jadra Morje Izola",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Matjaž Šmajgl"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Matjaž Šmajgl"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Matjaž Šmajgl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Toni Žvokelj",
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Moreno Mogorovič",
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17685": {
+   "id": 17685,
+   "round": 2,
+   "date": "2026-10-14T20:00",
+   "home": "Gorica Veterani",
+   "away": "Škofije 1",
+   "hs": 1,
+   "as": 9,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Milan Žižmond"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Milan Žižmond"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Iztok Čehovin"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Milan Žižmond"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17686": {
+   "id": 17686,
+   "round": 2,
+   "date": "2026-10-13T18:00",
+   "home": "Postojna",
+   "away": "Ventus",
+   "hs": 7,
+   "as": 3,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Kruno Vitkovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Stane Glažar"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Kruno Vitkovič"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Stane Glažar",
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Matjaž Krašna",
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17697": {
+   "id": 17697,
+   "round": 2,
+   "date": "2026-10-14T19:15",
+   "home": "Škofije 2",
+   "away": "Gorica II",
+   "hs": 3,
+   "as": 7,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Jordan Jakin"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Alessandro Rupil",
+      "Slavko Pavlin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17698": {
+   "id": 17698,
+   "round": 2,
+   "date": "2026-10-14T18:30",
+   "home": "Kamnje",
+   "away": "Burja mladi",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Martin Čučič",
+      "Martin Curk"
+     ],
+     "v": [
+      "Denis Premrl",
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17700": {
+   "id": 17700,
+   "round": 3,
+   "date": "2026-10-21T20:00",
+   "home": "Gorica II",
+   "away": "Kamnje",
+   "hs": 7,
+   "as": 3,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Zdenko Čargo"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Pavlin",
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Martin Čučič",
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": true
+    }
+   ]
+  },
+  "17701": {
+   "id": 17701,
+   "round": 3,
+   "date": "2026-11-02T19:00",
+   "home": "Ventus",
+   "away": "Škofije 2",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Samuel Poljšak",
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17702": {
+   "id": 17702,
+   "round": 3,
+   "date": "2026-10-21T19:15",
+   "home": "Škofije 1",
+   "away": "Postojna",
+   "hs": 8,
+   "as": 2,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Gorazd Nastran"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Zdenko Lipovec"
+     ],
+     "v": [
+      "Stane Glažar"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Slavko Legat",
+      "Jernej Kokelj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17703": {
+   "id": 17703,
+   "round": 3,
+   "date": "2026-10-20T20:15",
+   "home": "Jadra Morje Izola",
+   "away": "Gorica Veterani",
+   "hs": 7,
+   "as": 3,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Moreno Mogorovič"
+     ],
+     "v": [
+      "Milan Žižmond"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Milan Žižmond"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Moreno Mogorovič"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Milan Žižmond"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Vincent Cergolj"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Matjaž Primc",
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17704": {
+   "id": 17704,
+   "round": 3,
+   "date": "2026-10-21T19:00",
+   "home": "GOŠ Ozeljan",
+   "away": "Burja veterani",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Jure Logar",
+      "Evgen Logar"
+     ],
+     "v": [
+      "Andrej Masilo",
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17724": {
+   "id": 17724,
+   "round": 4,
+   "date": "2026-11-04T20:00",
+   "home": "Gorica Veterani",
+   "away": "GOŠ Ozeljan",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Dean Mavri"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Evgen Logar",
+      "Jure Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17725": {
+   "id": 17725,
+   "round": 4,
+   "date": "2026-11-03T18:00",
+   "home": "Postojna",
+   "away": "Jadra Morje Izola",
+   "hs": 5,
+   "as": 5,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Matjaž Šmajgl"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Miha Režun"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Miha Režun"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Legat",
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Moreno Mogorovič",
+      "Matjaž Primc"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": true
+    }
+   ]
+  },
+  "17726": {
+   "id": 17726,
+   "round": 4,
+   "date": "2026-11-04T19:15",
+   "home": "Škofije 2",
+   "away": "Škofije 1",
+   "hs": 3,
+   "as": 7,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Iztok Čehovin"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17727": {
+   "id": 17727,
+   "round": 4,
+   "date": "2026-11-04T18:30",
+   "home": "Kamnje",
+   "away": "Ventus",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Kruno Vitkovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Martin Čučič",
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Matjaž Krašna",
+      "Kruno Vitkovič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": true
+    }
+   ]
+  },
+  "17728": {
+   "id": 17728,
+   "round": 4,
+   "date": "2026-11-11T18:30",
+   "home": "Burja mladi",
+   "away": "Gorica II",
+   "hs": 5,
+   "as": 5,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jure Makovec"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Dejan Premrl"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Jordan Jakin"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Jordan Jakin"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Jure Makovec"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Denis Premrl",
+      "Jure Makovec"
+     ],
+     "v": [
+      "Alessandro Rupil",
+      "Slavko Pavlin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17730": {
+   "id": 17730,
+   "round": 5,
+   "date": "2026-11-09T19:00",
+   "home": "Ventus",
+   "away": "Burja mladi",
+   "hs": 0,
+   "as": 10,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Jure Makovec"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Jure Makovec"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Jure Makovec"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Matjaž Krašna",
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Denis Premrl",
+      "Jure Makovec"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17731": {
+   "id": 17731,
+   "round": 5,
+   "date": "2026-11-11T19:15",
+   "home": "Škofije 1",
+   "away": "Kamnje",
+   "hs": 8,
+   "as": 2,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Iztok Čehovin"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Talite Barrile"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Zdenko Lipovec"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Martin Čučič",
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17732": {
+   "id": 17732,
+   "round": 5,
+   "date": "2026-11-10T20:15",
+   "home": "Jadra Morje Izola",
+   "away": "Škofije 2",
+   "hs": 7,
+   "as": 3,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Mitja Gašperič"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Mitja Gašperič"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Matjaž Šmajgl"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Samo Bezjak",
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Alois Brandmayer",
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17733": {
+   "id": 17733,
+   "round": 5,
+   "date": "2026-11-11T19:00",
+   "home": "GOŠ Ozeljan",
+   "away": "Postojna",
+   "hs": 0,
+   "as": 10,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jure Logar"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Evgen Logar",
+      "Jure Logar"
+     ],
+     "v": [
+      "Slavko Legat",
+      "Iztok Nadoh"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17734": {
+   "id": 17734,
+   "round": 5,
+   "date": "2026-11-11T18:30",
+   "home": "Burja veterani",
+   "away": "Gorica Veterani",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Evgen Milost"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Evgen Milost"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Dean Mavri"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Andrej Masilo",
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17766": {
+   "id": 17766,
+   "round": 6,
+   "date": "2026-11-17T18:00",
+   "home": "Postojna",
+   "away": "Burja veterani",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Stane Glažar"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Jernej Kokelj"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Legat",
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Toni Žvokelj",
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17767": {
+   "id": 17767,
+   "round": 6,
+   "date": "2026-11-18T19:15",
+   "home": "Škofije 2",
+   "away": "GOŠ Ozeljan",
+   "hs": 8,
+   "as": 2,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Jan Radovac"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Jan Radovac"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Jure Logar",
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17768": {
+   "id": 17768,
+   "round": 6,
+   "date": "2026-11-18T18:30",
+   "home": "Kamnje",
+   "away": "Jadra Morje Izola",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Moreno Mogorovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Evgen Nabergoj",
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Samo Bezjak",
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17769": {
+   "id": 17769,
+   "round": 6,
+   "date": "2026-11-18T18:30",
+   "home": "Burja mladi",
+   "away": "Škofije 1",
+   "hs": 2,
+   "as": 8,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jure Makovec"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Dejan Premrl"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Jure Makovec"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Dejan Premrl"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jure Makovec"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Dejan Premrl"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Dejan Premrl",
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17770": {
+   "id": 17770,
+   "round": 6,
+   "date": "2026-11-18T20:00",
+   "home": "Gorica II",
+   "away": "Ventus",
+   "hs": 8,
+   "as": 2,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Slavko Pavlin"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Matjaž Krašna"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Boštjan Žgavc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Samuel Poljšak"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Pavlin",
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Boštjan Žgavc",
+      "Samuel Poljšak"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17772": {
+   "id": 17772,
+   "round": 7,
+   "date": "2026-11-25T19:15",
+   "home": "Škofije 1",
+   "away": "Gorica II",
+   "hs": 10,
+   "as": 0,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Iztok Čehovin"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Zdenko Lipovec"
+     ],
+     "v": [
+      "Jordan Jakin"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Jordan Jakin"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Zdenko Čargo",
+      "Alessandro Rupil"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17773": {
+   "id": 17773,
+   "round": 7,
+   "date": "2026-11-24T20:15",
+   "home": "Jadra Morje Izola",
+   "away": "Burja mladi",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Kristian Ludvik"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Jure Makovec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Kristian Ludvik"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Samo Bezjak"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Kristian Ludvik"
+     ],
+     "v": [
+      "Jure Makovec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Miha Režun"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Samo Bezjak",
+      "Matjaž Primc"
+     ],
+     "v": [
+      "Dejan Premrl",
+      "Denis Črnilogar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": true
+    }
+   ]
+  },
+  "17774": {
+   "id": 17774,
+   "round": 7,
+   "date": "2026-11-25T19:00",
+   "home": "GOŠ Ozeljan",
+   "away": "Kamnje",
+   "hs": 0,
+   "as": 10,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jure Logar"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Jure Logar",
+      "Evgen Logar"
+     ],
+     "v": [
+      "Peter Vodopivec",
+      "Martin Čučič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17775": {
+   "id": 17775,
+   "round": 7,
+   "date": "2026-11-25T18:30",
+   "home": "Burja veterani",
+   "away": "Škofije 2",
+   "hs": 3,
+   "as": 7,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vlado Kolenko"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Leon Godejša"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Toni Žvokelj"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Vlado Kolenko",
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17776": {
+   "id": 17776,
+   "round": 7,
+   "date": "2026-11-24T20:00",
+   "home": "Gorica Veterani",
+   "away": "Postojna",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Dean Mavri"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Dean Mavri"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Milan Žižmond"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Dean Mavri"
+     ],
+     "v": [
+      "Jernej Kokelj"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Slavko Legat",
+      "Jernej Kokelj"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": true
+    }
+   ]
+  },
+  "17820": {
+   "id": 17820,
+   "round": 8,
+   "date": "2026-12-02T19:15",
+   "home": "Škofije 2",
+   "away": "Gorica Veterani",
+   "hs": 3,
+   "as": 7,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Evgen Milost"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Dušan Bažato"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Evgen Milost"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Vincenzo Sportello"
+     ],
+     "v": [
+      "Milan Žižmond"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Leon Godejša"
+     ],
+     "v": [
+      "Igor Varl"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Evgen Milost"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Vincenzo Sportello",
+      "Alois Brandmayer"
+     ],
+     "v": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17821": {
+   "id": 17821,
+   "round": 8,
+   "date": "2026-12-02T18:30",
+   "home": "Kamnje",
+   "away": "Burja veterani",
+   "hs": 5,
+   "as": 5,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Vlado Kolenko"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Peter Vodopivec",
+      "Martin Čučič"
+     ],
+     "v": [
+      "Iztok Kovač",
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": true
+    }
+   ]
+  },
+  "17822": {
+   "id": 17822,
+   "round": 8,
+   "date": "2026-12-02T18:30",
+   "home": "Burja mladi",
+   "away": "GOŠ Ozeljan",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Denis Premrl"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Denis Črnilogar"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Karin Praček"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Karin Praček",
+      "Dejan Premrl"
+     ],
+     "v": [
+      "Jure Logar",
+      "Evgen Logar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17824": {
+   "id": 17824,
+   "round": 8,
+   "date": "2026-11-30T19:00",
+   "home": "Ventus",
+   "away": "Škofije 1",
+   "hs": 0,
+   "as": 10,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Iztok Čehovin"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Edi Kocjančič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Tjaš Tence"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Iztok Čehovin"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Matjaž Krašna",
+      "Boštjan Žgavc"
+     ],
+     "v": [
+      "Tjaš Tence",
+      "Dušan Pakovič"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17877": {
+   "id": 17877,
+   "round": 9,
+   "date": "2026-12-09T18:30",
+   "home": "Burja veterani",
+   "away": "Burja mladi",
+   "hs": 1,
+   "as": 9,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Tadija Petrovič"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Tadija Petrovič"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Tadija Petrovič"
+     ],
+     "v": [
+      "Dejan Premrl"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Denis Premrl"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Iztok Kovač"
+     ],
+     "v": [
+      "Denis Črnilogar"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Iztok Kovač",
+      "Andrej Masilo"
+     ],
+     "v": [
+      "Dejan Premrl",
+      "Denis Črnilogar"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
+  "17878": {
+   "id": 17878,
+   "round": 9,
+   "date": "2026-12-09T20:00",
+   "home": "Gorica Veterani",
+   "away": "Kamnje",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Igor Varl"
+     ],
+     "v": [
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Evgen Milost"
+     ],
+     "v": [
+      "Martin Curk"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Evgen Nabergoj"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Milan Žižmond",
+      "Dušan Bažato"
+     ],
+     "v": [
+      "Martin Curk",
+      "Peter Vodopivec"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
+  "17879": {
+   "id": 17879,
+   "round": 9,
+   "date": "2026-12-08T18:00",
+   "home": "Postojna",
+   "away": "Škofije 2",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Jernej Kokelj"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Jan Radovac"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Slavko Legat"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Jernej Kokelj"
+     ],
+     "v": [
+      "Jan Radovac"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Stane Glažar"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jasna Šebjanič Pupis"
+     ],
+     "v": [
+      "Jan Radovac"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Stane Glažar"
+     ],
+     "v": [
+      "Vincenzo Sportello"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Gorazd Nastran"
+     ],
+     "v": [
+      "Alois Brandmayer"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Slavko Legat",
+      "Iztok Nadoh"
+     ],
+     "v": [
+      "Alois Brandmayer",
+      "Vincenzo Sportello"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  }
+ }
+}
