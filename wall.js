@@ -339,7 +339,12 @@ async function start() {
     if (!(await M.isSupported())) return;
     const reg = await navigator.serviceWorker.ready;
     const token = await M.getToken(M.getMessaging(app), { vapidKey: window.NTK_VAPID_KEY, serviceWorkerRegistration: reg });
-    if (token) await setDoc(doc(db, 'tokens', token), { uid: S.user.uid, lang: lang(), updatedAt: serverTimestamp() });
+    if (!token) return;
+    const base = { uid: S.user.uid, lang: lang(), updatedAt: serverTimestamp() };
+    const g = window.NTK && window.NTK.grp;
+    // skupina za opomnik pred klubskim turnirjem; če stara pravila tega še ne dovolijo, zapiše brez nje
+    try { await setDoc(doc(db, 'tokens', token), g ? { ...base, grp: g } : base); }
+    catch (e) { if (g) await setDoc(doc(db, 'tokens', token), base); else throw e; }
   }
 
   /* ---------- dogodki na prvi strani ---------- */
@@ -350,6 +355,7 @@ async function start() {
     el.innerHTML = E.length ? `<div class="card"><div class="row"><h3>${esc(T().events)}</h3><a class="small" href="#klub">${esc(LL().all)}</a></div>${E.map(p => { const d = tsDate(p.eventAt); return `<div class="item"><div class="dt soon"><b>${d.getDate()}</b><span>${esc(LL().months[d.getMonth()])}</span><span>${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}</span></div><div><span class="tag t-${esc(p.type)}">${esc(T().types[p.type])}</span><div>${esc(p.text.length > 120 ? p.text.slice(0, 118) + '…' : p.text)}</div><div class="small muted">${esc(p.place || '')}</div></div></div>`; }).join('')}</div>` : '';
   }
 
+  addEventListener('ntk:grp', () => { if (S.user && typeof Notification !== 'undefined' && Notification.permission === 'granted') registerToken().catch(() => {}); });
   addEventListener('ntk:lang', () => { render(); renderHomeEvents(); if (S.user && typeof Notification !== 'undefined' && Notification.permission === 'granted') registerToken().catch(() => {}); });
   render();
 }

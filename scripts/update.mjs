@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const { extractLiga, extractGame, extractKlubObjave, extractNtzs } = require('./extractors.cjs');
+const { extractLiga, extractGame, extractKlubObjave, extractNtzs, extractRazpored } = require('./extractors.cjs');
 
 const LIGA_URL = process.env.LIGA_URL || 'https://www.liga.si/Htmls/League.html?accessType=eyJBRE1JTiI6W10sIlNIT1dPTkxZQUNUSVZFIjowLCJVSUQiOlsxNjZdfQ';
 const KLUB_URL = process.env.KLUB_URL || 'https://www.ntk-skofije.si/objave/';
@@ -122,7 +122,15 @@ async function scrapeKlub(page) {
       return { image: full(lest) || null, podium: full(podij) || null };
     });
   } catch (e) { log('  Top12 ni uspel:', e.message); }
-  return { source: KLUB_URL, posts, top12 };
+  let razpored = null;
+  try {
+    razpored = await page.evaluate(`(${extractRazpored})()`);
+    if (razpored) razpored.source = TOP12_URL;
+    log(`  razpored: ${razpored ? razpored.groups.map(g => g.g + ':' + g.dates.length).join(' ') : 'ni najden'}`);
+  } catch (e) { log('  razpored ni uspel:', e.message); }
+  // če branje ne uspe, obdrži zadnji znani razpored
+  if (!razpored) razpored = (await readJson('klub.json', {}))?.razpored || null;
+  return { source: KLUB_URL, posts, top12, razpored };
 }
 
 async function scrapeNtzs(page) {

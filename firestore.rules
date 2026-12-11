@@ -97,9 +97,10 @@ service cloud.firestore {
     // Žetoni za obvestila (bere jih samo GitHub z administratorskim ključem)
     match /tokens/{tid} {
       allow create, update: if signedIn()
-        && request.resource.data.keys().hasOnly(['uid', 'lang', 'updatedAt'])
+        && request.resource.data.keys().hasOnly(['uid', 'lang', 'updatedAt', 'grp'])
         && request.resource.data.uid == request.auth.uid
-        && request.resource.data.lang in ['sl', 'it', 'en'];
+        && request.resource.data.lang in ['sl', 'it', 'en']
+        && (!('grp' in request.resource.data) || request.resource.data.grp in ['A', 'B', 'C', 'D', 'E']);
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
       allow read: if false;
     }

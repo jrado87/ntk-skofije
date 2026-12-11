@@ -14,7 +14,7 @@ const store = {
 let lang = store.get('lang', 'sl');
 if (!I18N[lang]) lang = 'sl';
 let L = I18N[lang];
-window.NTK = { lang };
+window.NTK = { lang, grp: null };
 
 let D = { liga: null, klub: null, ntzs: null, meta: null, dvoboji: null };
 const st = { mf: store.get('mf', 'Škofije 1'), pf: store.get('pf', 'us'), tf: store.get('tf', 'prihajajoci') };
@@ -263,6 +263,70 @@ function renderTop12() {
     (t.podium ? `<h2>${esc(L.podium)}</h2><a class="card zoom" style="display:block;padding:8px" href="${safeUrl(t.podium)}" target="_blank" rel="noopener"><img src="${safeUrl(t.podium)}" alt="" loading="lazy"></a>` : '');
 }
 
+
+/* ---------- klubski turnir: moja skupina ---------- */
+const GROUPS = ['A', 'B', 'C', 'D', 'E'];
+let grp = store.get('grp', null); if (!GROUPS.includes(grp)) grp = null;
+window.NTK.grp = grp;
+let grpEdit = false;
+const rzp = () => (D.klub?.razpored?.groups || []).filter(g => GROUPS.includes(g.g));
+const rzpDT = (g, e) => parseDT(`${e.date}T${g.time || '20:00'}`);
+const nextOf = g => { const now = Date.now() - 4 * 36e5; return (g?.dates || []).map(e => ({ ...e, dt: rzpDT(g, e) })).find(e => e.dt >= now) || null; };
+function setGrp(v) {
+  grp = GROUPS.includes(v) ? v : null; grpEdit = false;
+  store.set('grp', grp); window.NTK.grp = grp;
+  if (D.klub?.top12?.image) store.set('grpImg', D.klub.top12.image);
+  renderClub(); renderRazpored();
+  dispatchEvent(new Event('ntk:grp'));
+}
+function grpButtons() {
+  const G = rzp();
+  return `<div class="chips" style="flex-wrap:wrap;overflow:visible;margin:10px 0 0">${GROUPS.map(x => { const g = G.find(y => y.g === x); return `<button class="chip" data-grp="${x}" aria-pressed="${grp === x}">${x}${g && g.range ? ` <span class="small" style="opacity:.75;margin-left:4px">${esc(g.range.replace('-', '–'))}</span>` : ''}</button>`; }).join('')}</div>`;
+}
+function renderClub() {
+  const el = $('homeClub'); if (!el) return;
+  const C = L.club, G = rzp();
+  if (!G.length) { el.innerHTML = ''; return; }
+  if (!grp || grpEdit) {
+    el.innerHTML = `<div class="card"><h3 style="margin:0">${esc(C.title)}</h3><p class="small muted" style="margin:4px 0 0">${esc(C.pick)}</p>${grpButtons()}
+      <p class="small muted" style="margin:10px 0 0">${esc(C.remind)}</p></div>`;
+    return;
+  }
+  const g = G.find(x => x.g === grp), n = nextOf(g);
+  const img = D.klub?.top12?.image, seen = store.get('grpImg', null);
+  if (img && !seen) store.set('grpImg', img);
+  const ask = img && seen && seen !== img;
+  let body;
+  if (!n) body = `<p class="note">${esc(C.none)}</p>`;
+  else {
+    const dd = dayDiff(n.dt);
+    body = `<div class="item" style="border:0;padding:10px 0 0"><div class="dt${dd <= 3 ? ' soon' : ''}"><b>${n.dt.getDate()}</b><span>${esc(L.months[n.dt.getMonth()])}</span><span>${esc(g.time)}</span></div>
+      <div><div style="font-weight:600">${esc(fmt(n.dt))} ${esc(L.at)} ${esc(g.time)}</div><div class="small muted">${esc(C.round(n.n))} · ${esc(inDays(dd))}</div>${g.maybe ? `<div class="small muted">* ${esc(C.maybe)}</div>` : ''}</div></div>`;
+  }
+  el.innerHTML = `<div class="card"><div class="row"><h3 style="margin:0">${esc(C.yours)}</h3><span class="lab" style="white-space:nowrap">${esc(C.group)} ${esc(grp)}</span></div>${body}
+    ${ask ? `<div class="card" style="background:var(--tint);border:0;margin:12px 0 0;padding:12px"><div class="small" style="font-weight:600">${esc(C.newRank(grp))}</div><div class="btns"><button class="btn pri sm" data-grpok="1">${esc(C.yes(grp))}</button><button class="btn sm" data-grpedit="1">${esc(C.change)}</button><a class="btn sm" href="#top12">${esc(C.view)}</a></div></div>`
+      : `<div class="row" style="margin-top:8px"><a class="small" href="#top12">${esc(C.schedule)} →</a><button class="linkbtn small" data-grpedit="1">${esc(C.change)}</button></div>`}</div>`;
+}
+function renderRazpored() {
+  const el = $('razpored'); if (!el) return;
+  const C = L.club, G = rzp();
+  if (!G.length) { el.innerHTML = ''; return; }
+  const ord = [...G].sort((a, b) => a.g.localeCompare(b.g));
+  const N = Math.max(...ord.map(g => g.dates.length));
+  const now = Date.now() - 4 * 36e5;
+  el.innerHTML = `<h2>${esc(C.schedule)}</h2>${grp ? '' : `<p class="small muted" style="margin-top:-4px">${esc(C.pick)}</p>`}${grpButtons()}
+    <div class="card" style="padding:6px 0;margin-top:12px;overflow-x:auto"><table class="rzp"><thead><tr><th>${esc(C.group)}</th>${Array.from({ length: N }, (_, i) => `<th>${i + 1}.</th>`).join('')}</tr></thead><tbody>
+    ${ord.map(g => { const nx = nextOf(g); return `<tr class="${g.g === grp ? 'us' : ''}"><td><b>${esc(g.g)}</b><div class="small muted">${esc(L.days[g.wd] ?? '')} ${esc(g.time)}</div></td>${g.dates.map(e => { const d = rzpDT(g, e); const past = d < now; const isNext = nx && nx.n === e.n; return `<td class="${past ? 'past' : ''}${isNext ? ' nx' : ''}">${d.getDate()}.${d.getMonth() + 1}.${e.orig ? '<sup>†</sup>' : ''}</td>`; }).join('')}</tr>`; }).join('')}
+    </tbody></table></div>
+    <p class="small muted">${G.some(g => g.maybe) ? '* ' + esc(C.maybe) + '. ' : ''}${G.some(g => g.dates.some(e => e.orig)) ? '† ' + esc(C.fixed) + '. ' : ''}${esc(C.remind)}</p>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-grp],[data-grpedit],[data-grpok]'); if (!b) return;
+  if (b.dataset.grp) setGrp(b.dataset.grp);
+  else if (b.dataset.grpedit) { grpEdit = true; renderClub(); }
+  else if (b.dataset.grpok) { if (D.klub?.top12?.image) store.set('grpImg', D.klub.top12.image); renderClub(); }
+});
+
 /* ---------- skupno ---------- */
 function renderStamp() {
   const m = D.meta;
@@ -273,7 +337,7 @@ function renderStamp() {
 }
 function renderAll() {
   applyStatic(); route();
-  renderNext(); renderLastRes(); renderTables(); renderMatches(); renderPlayers(); renderTours(); renderPosts(); renderTop12(); renderStamp(); renderInstall();
+  renderNext(); renderLastRes(); renderTables(); renderMatches(); renderPlayers(); renderTours(); renderPosts(); renderTop12(); renderClub(); renderRazpored(); renderStamp(); renderInstall();
 }
 
 const VIEWS = ['domov', 'klub', 'liga', 'turnirji', 'objave', 'top12'];

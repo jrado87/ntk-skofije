@@ -160,4 +160,41 @@ function extractNtzs() {
   return seasons;
 }
 
-if (typeof module !== 'undefined') module.exports = { extractLiga, extractGame, extractKlubObjave, extractNtzs };
+// Razpored klubskih turnirjev (stran Top12): skupine A–E, dan, ura, 10 datumov.
+// Če datum ne pade na dan skupine (tipkarska napaka), ga premakne na najbližji pravi dan (±3 dni).
+function extractRazpored() {
+  const clean = s => String(s || '').replace(/ /g, ' ').replace(/\s+/g, ' ').trim();
+  const T = [...document.querySelectorAll('table')].find(t => t.rows.length > 1 && /group|skupina|gruppo/i.test(clean(t.rows[0].innerText)));
+  if (!T) return null;
+  const head = [...T.rows[0].cells].map(c => clean(c.innerText));
+  const WD = { ned: 0, pon: 1, tor: 2, sre: 3, čet: 4, cet: 4, pet: 5, sob: 6 };
+  const iso = d => d.toISOString().slice(0, 10);
+  const groups = [];
+  for (const r of [...T.rows].slice(1)) {
+    const c = [...r.cells].map(x => clean(x.innerText));
+    const m = c[0].match(/^([A-Z])(?![A-Za-z])\s*(.*)$/);
+    if (!m) continue;
+    const wdKey = (c[1].toLowerCase().match(/^[a-zč]{3}/) || [])[0];
+    const wd = wdKey in WD ? WD[wdKey] : null;
+    const tm = c.slice(1, 3).join(' ').match(/(\d{1,2})[:.](\d{2})/);
+    const g = { g: m[1], range: m[2].trim(), wd, time: tm ? `${tm[1].padStart(2, '0')}:${tm[2]}` : '20:00', maybe: /\*/.test(c.slice(1, 3).join(' ')), dates: [] };
+    c.forEach((x, i) => {
+      if (i < 1) return;
+      const d = x.match(/^(\d{1,2})\.(\d{1,2})\.(\d{2}|\d{4})$/);
+      if (!d) return;
+      const y = d[3].length === 2 ? 2000 + +d[3] : +d[3];
+      let dt = new Date(Date.UTC(y, +d[2] - 1, +d[1]));
+      const e = { n: +(head[i] || '').replace(/\D/g, '') || g.dates.length + 1, date: iso(dt) };
+      if (wd != null && dt.getUTCDay() !== wd) {
+        let diff = (wd - dt.getUTCDay() + 7) % 7; if (diff > 3) diff -= 7;
+        dt = new Date(dt.getTime() + diff * 864e5);
+        e.orig = e.date; e.date = iso(dt);
+      }
+      g.dates.push(e);
+    });
+    if (g.dates.length) groups.push(g);
+  }
+  return groups.length ? { groups } : null;
+}
+
+if (typeof module !== 'undefined') module.exports = { extractLiga, extractGame, extractKlubObjave, extractNtzs, extractRazpored };

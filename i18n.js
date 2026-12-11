@@ -29,6 +29,7 @@ window.I18N = {
       events: 'Prihajajoči dogodki kluba', loginToSee: 'Prijavi se v zavihku Klub za objave članov.'
     },
     duel: { home: 'Domači', away: 'Gostje', sets: 'Nizi', dbl: 'Dvojice', note: 'Podatki z liga.si. Tapni igralca za njegovo kartico.', singles: 'Posamično', winRate: 'Uspešnost', form: 'Zadnjih 5 posamičnih iger', games: 'Igre v sezoni', h2h: 'Medsebojno (posamično)', vs: 'proti', with: 'z', none: 'Za tega igralca še ni podatkov o igrah.', prev: 'Prejšnji dvoboj', tap: 'Tapni izid za vse igre dvoboja.' },
+    club: { title: 'Klubski turnir', yours: 'Tvoj naslednji klubski turnir', group: 'Skupina', pick: 'Izberi svojo skupino z lestvice Top12 in tukaj boš videl, kdaj igraš.', change: 'Spremeni skupino', round: n => `${n}. turnir`, maybe: 'Možna sprememba termina', none: 'V tej sezoni za tvojo skupino ni več turnirjev.', newRank: g => `Objavljena je nova lestvica Top12. Si še vedno v skupini ${g}?`, yes: g => `Da, ${g}`, view: 'Lestvica', schedule: 'Razpored klubskih turnirjev', fixed: 'datum popravljen na pravi dan v tednu (napaka v razporedu)', remind: 'Dan pred turnirjem dobiš opomnik, če si prijavljen na klubski zid in imaš vklopljena obvestila.' },
     code: 'SLO', locale: 'sl-SI',
     days: ['ned', 'pon', 'tor', 'sre', 'čet', 'pet', 'sob'],
     months: ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'avg', 'sep', 'okt', 'nov', 'dec'],
@@ -91,6 +92,7 @@ window.I18N = {
       events: 'Prossimi eventi del club', loginToSee: 'Accedi nella scheda Club per vedere i post dei soci.'
     },
     duel: { home: 'Casa', away: 'Ospiti', sets: 'Set', dbl: 'Doppio', note: 'Dati da liga.si. Tocca un giocatore per la sua scheda.', singles: 'Singolo', winRate: 'Vittorie', form: 'Ultime 5 partite in singolo', games: 'Partite della stagione', h2h: 'Scontri diretti (singolo)', vs: 'contro', with: 'con', none: 'Ancora nessun dato sulle partite di questo giocatore.', prev: 'Incontro precedente', tap: 'Tocca il risultato per tutte le partite.' },
+    club: { title: 'Torneo sociale', yours: 'Il tuo prossimo torneo sociale', group: 'Gruppo', pick: 'Scegli il tuo gruppo dalla classifica Top12 e qui vedrai quando giochi.', change: 'Cambia gruppo', round: n => `${n}° torneo`, maybe: 'Data soggetta a modifiche', none: 'Nessun altro torneo per il tuo gruppo in questa stagione.', newRank: g => `È uscita la nuova classifica Top12. Sei ancora nel gruppo ${g}?`, yes: g => `Sì, ${g}`, view: 'Classifica', schedule: 'Calendario dei tornei sociali', fixed: 'data corretta al giorno giusto della settimana (errore nel calendario)', remind: 'Il giorno prima del torneo ricevi un promemoria, se hai fatto l’accesso alla bacheca e hai attivato le notifiche.' },
     code: 'ITA', locale: 'it-IT',
     days: ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'],
     months: ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'],
@@ -156,6 +158,7 @@ window.I18N = {
       events: 'Upcoming club events', loginToSee: 'Sign in on the Club tab to see members’ posts.'
     },
     duel: { home: 'Home', away: 'Away', sets: 'Sets', dbl: 'Doubles', note: 'Data from liga.si. Tap a player for their card.', singles: 'Singles', winRate: 'Win rate', form: 'Last 5 singles games', games: 'Games this season', h2h: 'Head to head (singles)', vs: 'vs', with: 'with', none: 'No game data for this player yet.', prev: 'Previous match', tap: 'Tap a score for all games of the match.' },
+    club: { title: 'Club tournament', yours: 'Your next club tournament', group: 'Group', pick: 'Pick your group from the Top12 ranking and you will see here when you play.', change: 'Change group', round: n => `Tournament ${n}`, maybe: 'Date may change', none: 'No more tournaments for your group this season.', newRank: g => `A new Top12 ranking is out. Are you still in group ${g}?`, yes: g => `Yes, ${g}`, view: 'Ranking', schedule: 'Club tournament schedule', fixed: 'date moved to the correct weekday (error in the schedule)', remind: 'You get a reminder the day before, if you are signed in to the club wall and have notifications on.' },
     code: 'ENG', locale: 'en-GB',
     days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
     months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],

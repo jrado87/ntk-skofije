@@ -1,6 +1,6 @@
 // Service worker: aplikacija se odpre tudi brez povezave, prikazuje obvestila.
 // Ob spremembi index.html/app.js/wall.js povečaj VERSION.
-const VERSION = 'ntk-v7';
+const VERSION = 'ntk-v8';
 const SHELL = ['./', 'index.html', 'app.js', 'i18n.js', 'config.js', 'wall.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-64.png'];
 
 self.addEventListener('install', e => {

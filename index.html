@@ -112,6 +112,8 @@ tr.us td:first-child{box-shadow:inset 4px 0 var(--ball)}
 /* klubski zid */
 .stackf{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .stackcol{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.rzp{font-size:14px;width:100%}.rzp th,.rzp td{padding:7px 6px;text-align:center;white-space:nowrap}.rzp td:first-child,.rzp th:first-child{text-align:left;padding-left:12px}.rzp td.past{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--line)}.rzp td.nx{font-weight:700;color:var(--ball)}
+.linkbtn{background:none;border:0;padding:6px 0;color:var(--link);font:inherit;cursor:pointer;text-decoration:underline}
 .stackcol .btn{justify-content:center;min-height:48px}
 .stackf input{flex:1 1 200px}
 input,textarea{font:16px Barlow,system-ui,sans-serif;width:100%;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
@@ -194,6 +196,7 @@ body.noscroll{overflow:hidden}
 
   <section class="view" id="v-domov">
     <div id="nextTables"></div>
+    <div id="homeClub"></div>
     <div id="homeEvents"></div>
     <div class="card"><div class="row"><h3 data-t="lastResults">Zadnji izidi</h3><a class="small" href="#liga" data-t="toLeague">Liga →</a></div><div id="lastRes"></div></div>
     <div class="card"><div class="row"><h3 data-t="nextTours">Naslednji turnirji NTZS</h3><a class="small" href="#turnirji" data-t="allTours">Vsi →</a></div><div id="homeTour"></div></div>
@@ -239,6 +242,7 @@ body.noscroll{overflow:hidden}
     <h2 data-t="top12H">Klubska lestvica Top12</h2>
     <p class="muted small" style="margin-top:-4px" data-t="top12Note">Lestvico po vsakem klubskem turnirju objavi predsednik kluba. Tapni sliko za povečavo.</p>
     <div id="top12"></div>
+    <div id="razpored"></div>
     <p class="status"><span data-t="source">Vir</span>: <a href="https://www.ntk-skofije.si/top12/" target="_blank" rel="noopener">ntk-skofije.si/top12</a></p>
   </section>
 
