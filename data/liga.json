@@ -51,16 +51,16 @@
    "pts": 11
   },
   {
-   "rank": 5,
+   "rank": 11,
    "team": "Gorica II",
-   "played": 6,
-   "w": 4,
+   "played": 7,
+   "w": 5,
    "d": 1,
    "l": 1,
-   "diff": 8,
-   "gw": 34,
-   "gl": 26,
-   "pts": 9
+   "diff": 16,
+   "gw": 43,
+   "gl": 27,
+   "pts": 11
   },
   {
    "rank": 6,
@@ -113,17 +113,17 @@
   {
    "rank": 10,
    "team": "GOŠ Ozeljan",
-   "played": 7,
+   "played": 8,
    "w": 0,
    "d": 0,
-   "l": 7,
-   "diff": -56,
-   "gw": 7,
-   "gl": 63,
+   "l": 8,
+   "diff": -64,
+   "gw": 8,
+   "gl": 72,
    "pts": 0
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Ventus",
    "played": 7,
    "w": 0,
@@ -198,6 +198,16 @@
   },
   {
    "rank": 7,
+   "name": "Alessandro Rupil",
+   "team": "Gorica II",
+   "w": 15,
+   "l": 5,
+   "sw": 51,
+   "sl": 23,
+   "pts": 30
+  },
+  {
+   "rank": 8,
    "name": "Denis Premrl",
    "team": "Burja mladi",
    "w": 14,
@@ -207,7 +217,7 @@
    "pts": 28
   },
   {
-   "rank": 8,
+   "rank": 9,
    "name": "Denis Črnilogar",
    "team": "Burja mladi",
    "w": 13,
@@ -217,7 +227,7 @@
    "pts": 26
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Toni Žvokelj",
    "team": "Burja veterani",
    "w": 13,
@@ -227,7 +237,7 @@
    "pts": 26
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Edi Kocjančič",
    "team": "Škofije 1",
    "w": 13,
@@ -237,7 +247,7 @@
    "pts": 26
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "Iztok Nadoh",
    "team": "Postojna",
    "w": 13,
@@ -247,17 +257,17 @@
    "pts": 26
   },
   {
-   "rank": 12,
-   "name": "Alessandro Rupil",
+   "rank": 13,
+   "name": "Slavko Pavlin",
    "team": "Gorica II",
    "w": 12,
-   "l": 5,
-   "sw": 42,
-   "sl": 23,
+   "l": 1,
+   "sw": 38,
+   "sl": 8,
    "pts": 24
   },
   {
-   "rank": 13,
+   "rank": 14,
    "name": "Alois Brandmayer",
    "team": "Škofije 2",
    "w": 12,
@@ -265,16 +275,6 @@
    "sw": 49,
    "sl": 56,
    "pts": 24
-  },
-  {
-   "rank": 14,
-   "name": "Slavko Pavlin",
-   "team": "Gorica II",
-   "w": 11,
-   "l": 1,
-   "sw": 35,
-   "sl": 8,
-   "pts": 22
   },
   {
    "rank": 15,
@@ -458,6 +458,26 @@
   },
   {
    "rank": 33,
+   "name": "Jure Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 4,
+   "l": 5,
+   "sw": 14,
+   "sl": 16,
+   "pts": 8
+  },
+  {
+   "rank": 34,
+   "name": "Tadej Kenda",
+   "team": "Gorica II",
+   "w": 4,
+   "l": 8,
+   "sw": 13,
+   "sl": 28,
+   "pts": 8
+  },
+  {
+   "rank": 35,
    "name": "Martin Curk",
    "team": "Kamnje",
    "w": 4,
@@ -467,7 +487,7 @@
    "pts": 8
   },
   {
-   "rank": 34,
+   "rank": 36,
    "name": "Kristian Ludvik",
    "team": "Jadra Morje Izola",
    "w": 3,
@@ -477,7 +497,7 @@
    "pts": 6
   },
   {
-   "rank": 35,
+   "rank": 37,
    "name": "Zdenko Lipovec",
    "team": "Škofije 1",
    "w": 3,
@@ -487,17 +507,17 @@
    "pts": 6
   },
   {
-   "rank": 36,
-   "name": "Jure Logar",
-   "team": "GOŠ Ozeljan",
+   "rank": 38,
+   "name": "Zdenko Čargo",
+   "team": "Gorica II",
    "w": 3,
    "l": 5,
    "sw": 11,
-   "sl": 16,
+   "sl": 17,
    "pts": 6
   },
   {
-   "rank": 37,
+   "rank": 39,
    "name": "Milan Žižmond",
    "team": "Gorica Veterani",
    "w": 3,
@@ -507,7 +527,7 @@
    "pts": 6
   },
   {
-   "rank": 38,
+   "rank": 40,
    "name": "Jordan Jakin",
    "team": "Gorica II",
    "w": 3,
@@ -517,7 +537,7 @@
    "pts": 6
   },
   {
-   "rank": 39,
+   "rank": 41,
    "name": "Vlado Kolenko",
    "team": "Burja veterani",
    "w": 3,
@@ -527,7 +547,7 @@
    "pts": 6
   },
   {
-   "rank": 40,
+   "rank": 42,
    "name": "Jan Radovac",
    "team": "Škofije 2",
    "w": 2,
@@ -537,7 +557,7 @@
    "pts": 4
   },
   {
-   "rank": 41,
+   "rank": 43,
    "name": "Stane Glažar",
    "team": "Postojna",
    "w": 2,
@@ -547,17 +567,7 @@
    "pts": 4
   },
   {
-   "rank": 42,
-   "name": "Zdenko Čargo",
-   "team": "Gorica II",
-   "w": 2,
-   "l": 4,
-   "sw": 8,
-   "sl": 14,
-   "pts": 4
-  },
-  {
-   "rank": 43,
+   "rank": 44,
    "name": "Peter Vodopivec",
    "team": "Kamnje",
    "w": 2,
@@ -567,17 +577,17 @@
    "pts": 4
   },
   {
-   "rank": 44,
+   "rank": 45,
    "name": "Evgen Logar",
    "team": "GOŠ Ozeljan",
    "w": 2,
-   "l": 14,
+   "l": 15,
    "sw": 11,
-   "sl": 43,
+   "sl": 46,
    "pts": 4
   },
   {
-   "rank": 45,
+   "rank": 46,
    "name": "Miha Režun",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -587,7 +597,7 @@
    "pts": 2
   },
   {
-   "rank": 46,
+   "rank": 47,
    "name": "Mitja Gašperič",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -597,7 +607,7 @@
    "pts": 2
   },
   {
-   "rank": 47,
+   "rank": 48,
    "name": "Vincent Cergolj",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -607,23 +617,13 @@
    "pts": 2
   },
   {
-   "rank": 48,
+   "rank": 49,
    "name": "Andrej Masilo",
    "team": "Burja veterani",
    "w": 1,
    "l": 6,
    "sw": 3,
    "sl": 19,
-   "pts": 2
-  },
-  {
-   "rank": 49,
-   "name": "Tadej Kenda",
-   "team": "Gorica II",
-   "w": 1,
-   "l": 8,
-   "sw": 4,
-   "sl": 24,
    "pts": 2
   },
   {
@@ -661,9 +661,9 @@
    "name": "Gregor Leban",
    "team": "GOŠ Ozeljan",
    "w": 0,
-   "l": 8,
-   "sw": 4,
-   "sl": 24,
+   "l": 10,
+   "sw": 6,
+   "sl": 30,
    "pts": 0
   },
   {
@@ -678,16 +678,6 @@
   },
   {
    "rank": 55,
-   "name": "Tomaž Logar",
-   "team": "GOŠ Ozeljan",
-   "w": 0,
-   "l": 13,
-   "sw": 1,
-   "sl": 39,
-   "pts": 0
-  },
-  {
-   "rank": 56,
    "name": "Boštjan Žgavc",
    "team": "Ventus",
    "w": 0,
@@ -697,13 +687,23 @@
    "pts": 0
   },
   {
+   "rank": 56,
+   "name": "Tomaž Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 0,
+   "l": 16,
+   "sw": 3,
+   "sl": 48,
+   "pts": 0
+  },
+  {
    "rank": 57,
    "name": "Aleksander Mervič",
    "team": "GOŠ Ozeljan",
    "w": 0,
-   "l": 18,
+   "l": 20,
    "sw": 13,
-   "sl": 54,
+   "sl": 60,
    "pts": 0
   }
  ],
@@ -1274,8 +1274,8 @@
    "home": "GOŠ Ozeljan",
    "away": "Gorica II",
    "time": "19:00",
-   "hs": null,
-   "as": null,
+   "hs": 1,
+   "as": 9,
    "id": 17876,
    "date": "2026-12-09T19:00",
    "bye": false

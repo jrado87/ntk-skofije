@@ -5188,6 +5188,139 @@
     }
    ]
   },
+  "17876": {
+   "id": 17876,
+   "round": 9,
+   "date": "2026-12-09T19:00",
+   "home": "GOŠ Ozeljan",
+   "away": "Gorica II",
+   "hs": 1,
+   "as": 9,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Slavko Pavlin"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Aleksander Mervič"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Gregor Leban"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jure Logar"
+     ],
+     "v": [
+      "Zdenko Čargo"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Evgen Logar"
+     ],
+     "v": [
+      "Alessandro Rupil"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tomaž Logar"
+     ],
+     "v": [
+      "Tadej Kenda"
+     ],
+     "hs": 2,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Evgen Logar",
+      "Jure Logar"
+     ],
+     "v": [
+      "Slavko Pavlin",
+      "Alessandro Rupil"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": true
+    }
+   ]
+  },
   "17877": {
    "id": 17877,
    "round": 9,
