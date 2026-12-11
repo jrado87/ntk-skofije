@@ -16,7 +16,7 @@ if (!I18N[lang]) lang = 'sl';
 let L = I18N[lang];
 window.NTK = { lang };
 
-let D = { liga: null, klub: null, ntzs: null, meta: null };
+let D = { liga: null, klub: null, ntzs: null, meta: null, dvoboji: null };
 const st = { mf: store.get('mf', 'Škofije 1'), pf: store.get('pf', 'us'), tf: store.get('tf', 'prihajajoci') };
 
 // "2026-12-16T19:15" -> lokalni datum
@@ -36,7 +36,7 @@ async function getJson(name) {
 async function load(showSpin) {
   const btn = $('refresh');
   if (showSpin) btn.classList.add('spin');
-  const names = ['liga', 'klub', 'ntzs', 'meta'];
+  const names = ['liga', 'klub', 'ntzs', 'meta', 'dvoboji'];
   const res = await Promise.allSettled(names.map(getJson));
   res.forEach((r, i) => { if (r.status === 'fulfilled') D[names[i]] = r.value; });
   btn.classList.remove('spin');
@@ -73,10 +73,11 @@ function renderNext() {
     let note = n.home === team ? L.homeGame : L.awayGame(n.home);
     if (rH && rA && Math.max(rH, rA) <= 2) note += ' ' + L.topDerby;
     if (bye) note += ' ' + L.byeBefore(fmt(bye.dt));
+    const prev = M.filter(m => m.hs != null && ((m.home === n.home && m.away === n.away) || (m.home === n.away && m.away === n.home))).pop();
     return `<article class="pt"><span class="lab">${esc(L.nextMatch)} · ${esc(team)}</span>
       <div class="vs"><div class="team">${esc(n.home)}<span class="rk">${rH ? esc(L.place(rH)) : ''}</span></div><div class="ballx" aria-hidden="true"></div><div class="team">${esc(n.away)}<span class="rk">${rA ? esc(L.place(rA)) : ''}</span></div></div>
       <div class="when"><div class="num">${esc(fmt(n.dt))} ${esc(L.at)} ${esc(n.time)}</div><span>${esc(L.round(n.round))} · ${esc(inDays(dd))}</span></div>
-      <p class="note">${esc(note)}</p></article>`;
+      <p class="note">${esc(note)}</p>${prev && duel(prev) ? `<button class="prevduel" data-duel="${prev.id}">${esc(L.duel.prev)}: ${esc(prev.home)} ${prev.hs}:${prev.as} ${esc(prev.away)} ›</button>` : ''}</article>`;
   }).join('');
 }
 
@@ -84,7 +85,7 @@ function renderLastRes() {
   const M = matches().filter(m => (US.includes(m.home) || US.includes(m.away)) && m.hs != null).slice(-4).reverse();
   let html = M.length ? M.map(m => {
     const t = US.find(u => u === m.home || u === m.away), r = resOf(m, t);
-    return `<div class="row lrow"><div><strong>${esc(m.home)} – ${esc(m.away)}</strong><div class="small muted">${esc(fmt(m.dt))} · ${esc(L.round(m.round))}</div></div><div class="row" style="gap:8px"><span class="num" style="font-size:22px">${m.hs}:${m.as}</span><span class="f ${r}">${L.res[r]}</span></div></div>`;
+    return `<div class="row lrow${duel(m) ? ' tap' : ''}"${duel(m) ? ` data-duel="${m.id}" role="button" tabindex="0"` : ''}><div><strong>${esc(m.home)} – ${esc(m.away)}</strong><div class="small muted">${esc(fmt(m.dt))} · ${esc(L.round(m.round))}</div></div><div class="row" style="gap:8px"><span class="num" style="font-size:22px">${m.hs}:${m.as}</span><span class="f ${r}">${L.res[r]}</span></div></div>`;
   }).join('') : `<p class="empty">${esc(L.noPlayed)}</p>`;
   html += US.map(team => {
     const pl = matches().filter(m => (m.home === team || m.away === team) && m.hs != null);
@@ -113,8 +114,9 @@ function renderMatches() {
     let score;
     if (m.bye) score = `<span class="muted small">${esc(L.bye)}</span>`;
     else if (m.hs == null) score = m.dt < now ? `<span class="muted small">${esc(L.notEntered)}</span>` : `<span class="muted">${esc(m.time)}</span>`;
-    else score = `<strong>${m.hs}:${m.as}</strong>${r && st.mf !== 'all' ? ` <span class="f ${r}" style="width:20px;height:20px;font-size:11px">${L.res[r]}</span>` : ''}`;
-    return `<tr class="${t && st.mf === 'all' ? 'us' : ''}"><td>${m.round}.</td><td style="white-space:nowrap">${esc(fmt(m.dt))}</td><td>${esc(m.home)}<br><span class="muted">${esc(m.away)}</span></td><td class="r">${score}</td></tr>`;
+    else score = `<strong>${m.hs}:${m.as}</strong>${r && st.mf !== 'all' ? ` <span class="f ${r}" style="width:20px;height:20px;font-size:11px">${L.res[r]}</span>` : ''}${duel(m) ? ' <span class="chev" aria-hidden="true">›</span>' : ''}`;
+    const dd = duel(m);
+    return `<tr class="${t && st.mf === 'all' ? 'us' : ''}${dd ? ' tap' : ''}"${dd ? ` data-duel="${m.id}" role="button" tabindex="0"` : ''}><td>${m.round}.</td><td style="white-space:nowrap">${esc(fmt(m.dt))}</td><td>${esc(m.home)}<br><span class="muted">${esc(m.away)}</span></td><td class="r">${score}</td></tr>`;
   }).join('');
 }
 
@@ -124,9 +126,86 @@ function renderPlayers() {
   const P = (D.liga?.players || []).filter(p => st.pf === 'all' || US.includes(p.team));
   $('players').innerHTML = `<tr><th>${h.rank}</th><th>${esc(h.player)}</th><th class="r">${esc(h.wl)}</th><th class="r">${esc(h.pts)}</th></tr>` + P.map(p => {
     const pct = p.w + p.l ? Math.round(100 * p.w / (p.w + p.l)) : 0;
-    return `<tr class="${US.includes(p.team) && st.pf === 'all' ? 'us' : ''}"><td>${p.rank}.</td><td><strong>${esc(p.name)}</strong> <span class="small muted">${esc(p.team)}</span><div class="bar" title="${esc(L.winPct(pct))}"><i style="width:${pct}%"></i></div></td><td class="r">${p.w}:${p.l}<div class="small muted">${pct} %</div></td><td class="r"><strong>${p.pts}</strong></td></tr>`;
+    return `<tr class="${US.includes(p.team) && st.pf === 'all' ? 'us' : ''}"><td>${p.rank}.</td><td><button class="plink" data-player="${esc(p.name)}">${esc(p.name)}</button> <span class="small muted">${esc(p.team)}</span><div class="bar" title="${esc(L.winPct(pct))}"><i style="width:${pct}%"></i></div></td><td class="r">${p.w}:${p.l}<div class="small muted">${pct} %</div></td><td class="r"><strong>${p.pts}</strong></td></tr>`;
   }).join('');
 }
+
+/* ---------- dvoboji: igre posameznega dvoboja ---------- */
+const duel = m => m && m.id && D.dvoboji && D.dvoboji.games && D.dvoboji.games[m.id];
+const allDuels = () => Object.values((D.dvoboji && D.dvoboji.games) || {}).map(d => ({ ...d, dt: parseDT(d.date) })).sort((a, b) => a.dt - b.dt);
+const isUsName = n => (D.liga?.players || []).some(p => p.name === n && US.includes(p.team));
+const pname = n => `<button class="plink${isUsName(n) ? ' us' : ''}" data-player="${esc(n)}">${esc(n)}</button>`;
+
+let sheetOpen = false;
+function openSheet(html) {
+  $('sheetBody').innerHTML = html;
+  $('sheet').hidden = false; document.body.classList.add('noscroll');
+  $('sheetBody').scrollTop = 0;
+  if (!sheetOpen) { sheetOpen = true; try { history.pushState({ sheet: 1 }, ''); } catch {} }
+  $('sheetClose').focus();
+}
+function closeSheet(fromPop) {
+  if (!sheetOpen) return;
+  sheetOpen = false; $('sheet').hidden = true; document.body.classList.remove('noscroll');
+  if (!fromPop) { try { if (history.state && history.state.sheet) history.back(); } catch {} }
+}
+addEventListener('popstate', () => { if (sheetOpen) closeSheet(true); });
+
+function duelHtml(d) {
+  const w = (g, side) => g.hs != null && g.vs != null && (side === 'h' ? g.hs > g.vs : g.vs > g.hs);
+  const rows = d.games.map(g => `<div class="game${g.dbl ? ' dbl' : ''}">
+      <div class="gn">${g.dbl ? esc(L.duel.dbl) : g.n + '.'}</div>
+      <div class="gp${w(g, 'h') ? ' win' : ''}">${g.h.map(pname).join('<br>')}</div>
+      <div class="gs"><b>${g.hs ?? '–'}</b>:<b>${g.vs ?? '–'}</b></div>
+      <div class="gp r2${w(g, 'v') ? ' win' : ''}">${g.v.map(pname).join('<br>')}</div></div>`).join('');
+  const dt = parseDT(d.date);
+  return `<div class="dhead"><div class="small muted">${esc(L.round(d.round))} · ${esc(fmt(dt))}</div>
+    <div class="dteams"><div>${esc(d.home)}</div><div class="num dscore">${d.hs}:${d.as}</div><div>${esc(d.away)}</div></div></div>
+    <div class="games"><div class="game ghead"><div></div><div>${esc(L.duel.home)}</div><div>${esc(L.duel.sets)}</div><div class="r2">${esc(L.duel.away)}</div></div>${rows}</div>
+    <p class="small muted" style="margin-top:12px">${esc(L.duel.note)}</p>`;
+}
+function openDuel(id) { const d = D.dvoboji && D.dvoboji.games && D.dvoboji.games[id]; if (d) openSheet(duelHtml(d)); }
+
+function playerHtml(name) {
+  const p = (D.liga?.players || []).find(x => x.name === name);
+  const list = [];
+  allDuels().forEach(d => d.games.forEach(g => {
+    const inH = g.h.includes(name), inV = g.v.includes(name);
+    if (!inH && !inV) return;
+    const me = inH ? g.hs : g.vs, op = inH ? g.vs : g.hs;
+    list.push({ d, g, dbl: g.dbl, partner: (inH ? g.h : g.v).filter(x => x !== name), opp: inH ? g.v : g.h, me, op, win: me != null && op != null && me > op, oppTeam: inH ? d.away : d.home });
+  }));
+  const singles = list.filter(x => !x.dbl), dbl = list.filter(x => x.dbl);
+  const sw = singles.filter(x => x.win).length, dw = dbl.filter(x => x.win).length;
+  const last = singles.slice(-5);
+  // medsebojni: nasprotniki v posamičnih igrah
+  const h2h = {};
+  singles.forEach(x => { const o = x.opp[0]; if (!o) return; (h2h[o] = h2h[o] || { w: 0, l: 0, team: x.oppTeam }); x.win ? h2h[o].w++ : h2h[o].l++; });
+  const rows = list.slice().reverse().map(x => `<div class="pg">
+      <div class="pgd small muted">${esc(fmt(x.d.dt))}<br>${esc(x.oppTeam)}</div>
+      <div>${x.dbl ? `<span class="tag">${esc(L.duel.dbl)}</span> ${x.partner.length ? esc(L.duel.with) + ' ' + x.partner.map(pname).join(', ') + '<br>' : ''}` : ''}${esc(L.duel.vs)} ${x.opp.map(pname).join(' / ')}</div>
+      <div class="r"><span class="f ${x.win ? 'W' : 'L'}">${L.res[x.win ? 'W' : 'L']}</span> <b>${x.me}:${x.op}</b></div></div>`).join('');
+  const h2hRows = Object.entries(h2h).sort((a, b) => (b[1].w + b[1].l) - (a[1].w + a[1].l) || a[0].localeCompare(b[0])).map(([o, v]) =>
+    `<tr><td>${pname(o)}<div class="small muted">${esc(v.team)}</div></td><td class="r"><b>${v.w}:${v.l}</b></td></tr>`).join('');
+  return `<div class="dhead"><div class="small muted">${esc(p ? p.team : '')}${p ? ' · ' + esc(L.place(p.rank)) : ''}</div><h2 style="margin:4px 0 10px">${esc(name)}</h2>
+    <div class="stats"><div><b class="num">${sw}:${singles.length - sw}</b><span>${esc(L.duel.singles)}</span></div><div><b class="num">${dw}:${dbl.length - dw}</b><span>${esc(L.duel.dbl)}</span></div><div><b class="num">${singles.length ? Math.round(100 * sw / singles.length) : 0} %</b><span>${esc(L.duel.winRate)}</span></div></div>
+    ${last.length ? `<div class="small muted" style="margin-top:10px">${esc(L.duel.form)}</div><div class="form">${last.map(x => `<span class="f ${x.win ? 'W' : 'L'}" title="${esc(x.opp.join(' / '))} ${x.me}:${x.op}">${L.res[x.win ? 'W' : 'L']}</span>`).join('')}</div>` : ''}</div>
+    ${list.length ? `<h3 style="margin:16px 0 6px">${esc(L.duel.games)}</h3>${rows}
+    ${h2hRows ? `<h3 style="margin:18px 0 6px">${esc(L.duel.h2h)}</h3><table>${h2hRows}</table>` : ''}` : `<p class="empty">${esc(L.duel.none)}</p>`}`;
+}
+function openPlayer(name) { openSheet(playerHtml(name)); }
+
+document.addEventListener('click', e => {
+  const pl = e.target.closest('[data-player]');
+  if (pl) { e.preventDefault(); e.stopPropagation(); openPlayer(pl.dataset.player); return; }
+  const du = e.target.closest('[data-duel]');
+  if (du) { openDuel(du.dataset.duel); return; }
+  if (e.target.id === 'sheet' || e.target.closest('#sheetClose')) closeSheet();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && sheetOpen) closeSheet();
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('[data-duel]')) { e.preventDefault(); openDuel(e.target.dataset.duel); }
+});
 
 /* ---------- turnirji NTZS ---------- */
 const events = () => (D.ntzs?.seasons || []).flatMap(s => s.events.map(e => ({ ...e, season: s.season, d: e.date ? parseDT(e.date) : null, de: e.endDate ? parseDT(e.endDate) : null }))).filter(e => e.d);
@@ -215,7 +294,7 @@ bindChips('mChips', 'mf', renderMatches);
 bindChips('pChips', 'pf', renderPlayers);
 bindChips('tChips', 'tf', renderTours);
 $('refresh').addEventListener('click', () => load(true));
-$('lang').addEventListener('change', e => { lang = I18N[e.target.value] ? e.target.value : 'sl'; L = I18N[lang]; window.NTK.lang = lang; store.set('lang', lang); renderAll(); dispatchEvent(new Event('ntk:lang')); });
+$('lang').addEventListener('change', e => { closeSheet(); lang = I18N[e.target.value] ? e.target.value : 'sl'; L = I18N[lang]; window.NTK.lang = lang; store.set('lang', lang); renderAll(); dispatchEvent(new Event('ntk:lang')); });
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') load(false); });
 
 /* namestitev na telefon */

@@ -55,7 +55,35 @@ function extractLiga() {
       matches.push({ round: +a[1], home: a[2].trim(), away: b[1].trim(), day: +b[2], month: +b[3], year: b[4] ? +b[4] : null, time: c[1], hs: c[2] != null ? +c[2] : null, as: c[3] != null ? +c[3] : null });
     }
   }
+  // številka dvoboja na liga.si (za podrobnosti iger)
+  const lis = [...document.querySelectorAll('li[onclick*="btnGame_onClick"]')];
+  lis.forEach(li => {
+    const id = (li.getAttribute('onclick').match(/btnGame_onClick\((\d+)/) || [])[1];
+    const round = parseInt((li.querySelector('td') || {}).textContent, 10);
+    const teams = [...li.querySelectorAll('.teamDiv')].map(d => d.textContent.trim());
+    const m = matches.find(x => !x.id && x.round === round && x.home === teams[0] && x.away === teams[1]);
+    if (m && id) m.id = +id;
+  });
   return { standings, players, matches };
+}
+
+/* ---------- liga.si: podrobnosti odprtega dvoboja ---------- */
+function extractGame() {
+  const txt = id => {
+    const e = document.getElementById(id);
+    if (!e) return null;
+    if (e.tagName === 'SELECT') { const o = e.options[e.selectedIndex]; return o && o.value && o.value !== '0' ? o.text.trim() : null; }
+    return String(e.value == null ? '' : e.value).trim();
+  };
+  const games = [];
+  for (let n = 1; n <= 30; n++) {
+    if (!document.getElementById(`game_g${n}plyr_H1`)) break;
+    const h = [txt(`game_g${n}plyr_H1`), txt(`game_g${n}plyr_H2`)].filter(Boolean);
+    const v = [txt(`game_g${n}plyr_V1`), txt(`game_g${n}plyr_V2`)].filter(Boolean);
+    const hs = txt(`game_g${n}res_H`), vs = txt(`game_g${n}res_V`);
+    games.push({ n, h, v, hs: hs === '' || hs == null ? null : +hs, vs: vs === '' || vs == null ? null : +vs, dbl: !!document.getElementById(`game_g${n}plyr_H2`) });
+  }
+  return games;
 }
 
 /* ---------- ntk-skofije.si/objave ---------- */
@@ -132,4 +160,4 @@ function extractNtzs() {
   return seasons;
 }
 
-if (typeof module !== 'undefined') module.exports = { extractLiga, extractKlubObjave, extractNtzs };
+if (typeof module !== 'undefined') module.exports = { extractLiga, extractGame, extractKlubObjave, extractNtzs };

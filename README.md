@@ -5,7 +5,7 @@ Spletna aplikacija (PWA) za člane NTK Škofije. Na telefonu jo dodaš na začet
 **Zavihki:**
 - **Domov:** naslednji tekmi Škofij 1 in 2, zadnji izidi, prihajajoči dogodki kluba, turnirji NTZS, lestvica in zadnja objava.
 - **Klub:** zid članov. Objave (uspeh, najava, sestanek, turnir, sprememba), slike, komentarji, odzivi 👍 🏓 🎉 💪 ❤️ in obvestila na telefon.
-- **Liga:** Primorska liga ([liga.si](https://www.liga.si/pntl.html)), torej lestvica, tekme in igralci.
+- **Liga:** Primorska liga ([liga.si](https://www.liga.si/pntl.html)), torej lestvica, tekme in igralci. Tap na izid odpre vse igre dvoboja, tap na igralca njegovo kartico (posamično, dvojice, forma, medsebojni izidi).
 - **Turnirji:** rekreativni in veteranski turnirji NTZS z razpisi in rezultati ([ntzs.si](https://ntzs.si/rekreativni-veteranski-namizni-tenis/)).
 - **Novice:** objave s [klubske strani](https://www.ntk-skofije.si/objave/) in lestvica Top12.
 
@@ -78,7 +78,7 @@ Zid uporablja Googlov Firebase v brezplačnem paketu **Spark**. Bančna kartica 
 | `i18n.js` | prevodi (SLO, ITA, ENG) |
 | `wall.js`, `config.js`, `firestore.rules` | klubski zid (Firebase) |
 | `manifest.webmanifest`, `sw.js`, `icons/` | namestitev na telefon, delovanje brez povezave, obvestila |
-| `data/*.json` | podatki lige, kluba in NTZS (piše jih samodejna osvežitev) |
+| `data/*.json` | podatki lige, kluba in NTZS ter igre vseh dvobojev (`dvoboji.json`); piše jih samodejna osvežitev |
 | `scripts/update.mjs`, `scripts/extractors.cjs` | branje strani z nevidnim brskalnikom |
 | `scripts/notify.mjs` | pošiljanje obvestil o novih objavah |
 | `.github/workflows/` | urnika (podatki vsake 3 ure, obvestila vsakih 10 minut) |

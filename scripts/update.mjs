@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
-const { extractLiga, extractKlubObjave, extractNtzs } = require('./extractors.cjs');
+const { extractLiga, extractGame, extractKlubObjave, extractNtzs } = require('./extractors.cjs');
 
 const LIGA_URL = process.env.LIGA_URL || 'https://www.liga.si/Htmls/League.html?accessType=eyJBRE1JTiI6W10sIlNIT1dPTkxZQUNUSVZFIjowLCJVSUQiOlsxNjZdfQ';
 const KLUB_URL = process.env.KLUB_URL || 'https://www.ntk-skofije.si/objave/';
@@ -59,7 +59,51 @@ async function scrapeLiga(page) {
     delete m.day; delete m.month; delete m.year;
   });
   if (raw.standings.length < 4 || raw.matches.length < 4) throw new Error(`premalo podatkov (ekipe ${raw.standings.length}, tekme ${raw.matches.length})`);
+  await scrapeGames(page, raw.matches);
   return { source: 'https://www.liga.si/pntl.html', season: `${startYear}/${startYear + 1}`, ...raw };
+}
+
+// Odpre vsak odigran dvoboj, ki ga še nimamo (ali se mu je izid spremenil), in prebere igre.
+async function scrapeGames(page, matches) {
+  const old = await readJson('dvoboji.json', { games: {} });
+  const keep = {};
+  const ids = new Set(matches.filter(m => m.id).map(m => String(m.id)));
+  for (const [k, v] of Object.entries(old.games || {})) if (ids.has(k)) keep[k] = v;
+  const todo = matches.filter(m => m.id && m.hs != null && !m.bye &&
+    !(keep[m.id] && keep[m.id].hs === m.hs && keep[m.id].as === m.as && keep[m.id].games.length));
+  log(`  dvoboji: shranjenih ${Object.keys(keep).length}, novih za branje ${todo.length}`);
+  let done = 0;
+  for (const m of todo) {
+    try {
+      const ok = await page.evaluate(async id => {
+        const sleep = ms => new Promise(r => setTimeout(r, ms));
+        const close = document.querySelector('[onclick*="Game_01.btnClose_onClick"]');
+        if (close && close.offsetParent !== null) { close.click(); await sleep(400); }
+        const li = [...document.querySelectorAll('li[onclick*="btnGame_onClick"]')].find(l => new RegExp(`btnGame_onClick\\(${id}\\b`).test(l.getAttribute('onclick')));
+        if (!li) return false;
+        const s = document.getElementById('game_g1res_H'); if (s) s.value = '__';
+        li.click();
+        for (let i = 0; i < 60; i++) {
+          await sleep(150);
+          const e = document.getElementById('game_g1res_H');
+          if (e && e.value !== '__' && e.offsetParent !== null) { await sleep(250); return true; }
+        }
+        return false;
+      }, m.id);
+      if (!ok) { log(`  dvoboj ${m.id}: ni se odprl`); continue; }
+      const games = await page.evaluate(`(${extractGame})()`);
+      // preveri, da se igre ujemajo s končnim izidom
+      const hw = games.filter(g => g.hs != null && g.vs != null && g.hs > g.vs).length;
+      const vw = games.filter(g => g.hs != null && g.vs != null && g.vs > g.hs).length;
+      if (!games.length || hw !== m.hs || vw !== m.as) { log(`  dvoboj ${m.id}: igre (${hw}:${vw}) se ne ujemajo z izidom ${m.hs}:${m.as}, preskočim`); continue; }
+      keep[m.id] = { id: m.id, round: m.round, date: m.date, home: m.home, away: m.away, hs: m.hs, as: m.as, games };
+      done++;
+    } catch (e) { log(`  dvoboj ${m.id}: ${e.message}`); }
+  }
+  await page.evaluate(() => { const c = document.querySelector('[onclick*="Game_01.btnClose_onClick"]'); if (c && c.offsetParent !== null) c.click(); });
+  const out = { source: 'https://www.liga.si/pntl.html', games: keep };
+  if (JSON.stringify(out) !== JSON.stringify(old)) await writeJson('dvoboji.json', out);
+  log(`  dvoboji: prebranih ${done}, skupaj ${Object.keys(keep).length}`);
 }
 
 async function scrapeKlub(page) {
