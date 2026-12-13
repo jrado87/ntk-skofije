@@ -2,20 +2,21 @@
  "sources": {
   "liga": {
    "ok": true,
-   "checkedAt": "2026-12-13T19:30:25.899Z",
+   "checkedAt": "2026-12-13T22:26:34.566Z",
    "changedAt": "2026-12-11T09:47:14.031Z"
   },
   "klub": {
    "ok": true,
-   "checkedAt": "2026-12-13T19:30:26.878Z",
+   "checkedAt": "2026-12-13T22:26:35.716Z",
    "changedAt": "2026-12-11T09:47:14.831Z"
   },
   "ntzs": {
-   "ok": true,
-   "checkedAt": "2026-12-13T19:30:28.776Z",
-   "changedAt": "2026-12-10T15:16:50.239Z"
+   "ok": false,
+   "checkedAt": "2026-12-13T22:27:35.771Z",
+   "changedAt": "2026-12-10T15:16:50.239Z",
+   "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ntzs.si/rekreativni-veteranski-namizni-tenis/\", waiting until \"domcontentloaded\"\n"
   }
  },
- "updatedAt": "2026-12-13T19:30:28.810Z",
+ "updatedAt": "2026-12-13T22:27:35.796Z",
  "note": "začetni podatki – prepiše jih prva samodejna osvežitev"
 }
