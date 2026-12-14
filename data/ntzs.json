@@ -160,6 +160,22 @@
      ]
     },
     {
+     "date": "2026-12-19",
+     "endDate": null,
+     "weekday": "sobota",
+     "place": "Kamnik",
+     "title": "Dobrodelni novoletni turnir v namiznem tenisu",
+     "head": "sobota 19.12.2026, Kamnik",
+     "razpis": "https://ntzs.si/wp-content/uploads/turnir_kamnik_19_12_2026-%E2%80%93-Novoletni-1.pdf",
+     "rezultati": null,
+     "links": [
+      {
+       "label": "RAZPIS",
+       "url": "https://ntzs.si/wp-content/uploads/turnir_kamnik_19_12_2026-%E2%80%93-Novoletni-1.pdf"
+      }
+     ]
+    },
+    {
      "date": "2026-12-12",
      "endDate": null,
      "weekday": "sobota",
@@ -167,11 +183,15 @@
      "title": "3. Turnir za jakostno lestvico",
      "head": "sobota 12.12.2026, Ravne na Koroškem",
      "razpis": "https://ntzs.si/wp-content/uploads/3.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-RAVNE.pdf",
-     "rezultati": null,
+     "rezultati": "https://ntzs.si/wp-content/uploads/lestvica-3-2627.pdf",
      "links": [
       {
        "label": "RAZPIS",
        "url": "https://ntzs.si/wp-content/uploads/3.-TURNIR-JAKOSTNE-LESTVICE-RS-2026-RAVNE.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/lestvica-3-2627.pdf"
       }
      ]
     },
