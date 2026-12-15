@@ -150,11 +150,14 @@ let failed = 0;
 for (const [name, fn] of [['liga', scrapeLiga], ['klub', scrapeKlub], ['ntzs', scrapeNtzs]]) {
   try {
     log(`Berem ${name} …`);
-    const data = await fn(page);
+    let data;
+    // stran se kdaj ne odzove pravočasno: poskusi še enkrat čez 20 s
+    try { data = await fn(page); }
+    catch (e1) { log(`  ${name}: prvi poskus ni uspel (${String(e1.message || e1).split('\n')[0]}), poskušam znova …`); await new Promise(r => setTimeout(r, 20000)); data = await fn(page); }
     const old = await readJson(`${name}.json`, null);
     const changed = JSON.stringify(old) !== JSON.stringify(data);
     if (changed) await writeJson(`${name}.json`, data);
-    meta.sources[name] = { ok: true, checkedAt: new Date().toISOString(), ...(changed ? { changedAt: new Date().toISOString() } : { changedAt: meta.sources[name]?.changedAt }) };
+    meta.sources[name] = { ok: true, checkedAt: new Date().toISOString(), okAt: new Date().toISOString(), ...(changed ? { changedAt: new Date().toISOString() } : { changedAt: meta.sources[name]?.changedAt }) };
     log(`  ${name}: ${changed ? 'posodobljeno' : 'brez sprememb'}`);
   } catch (e) {
     failed++;

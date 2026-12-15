@@ -332,7 +332,8 @@ function renderStamp() {
   const m = D.meta;
   if (!m || !m.updatedAt) { $('stamp').textContent = ''; return; }
   const d = new Date(m.updatedAt);
-  const bad = Object.entries(m.sources || {}).filter(([, v]) => !v.ok).map(([k]) => ({ liga: 'liga.si', klub: 'ntk-skofije.si', ntzs: 'NTZS' }[k] || k));
+  // napako pokaži šele, ko vir ne uspe več kot 12 ur
+  const bad = Object.entries(m.sources || {}).filter(([, v]) => !v.ok && (!v.okAt || Date.now() - Date.parse(v.okAt) > 12 * 36e5)).map(([k]) => ({ liga: 'liga.si', klub: 'ntk-skofije.si', ntzs: 'NTZS' }[k] || k));
   $('stamp').textContent = L.checked(dShort(d), `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`) + (bad.length ? ` · ${L.failed}: ${bad.join(', ')}` : '');
 }
 function renderAll() {
@@ -350,6 +351,26 @@ function route() {
   $('sub').textContent = L.sub[v];
 }
 addEventListener('hashchange', () => { route(); scrollTo(0, 0); });
+
+/* ---------- gumb nazaj: največ dva koraka (zavihek → Domov → zapri aplikacijo) ---------- */
+(function () {
+  const isSub = () => !!(history.state && history.state.sub);
+  const h0 = location.hash.slice(1);
+  try {
+    if (h0 && h0 !== 'domov' && VIEWS.includes(h0)) { history.replaceState({ home: 1 }, '', '#domov'); history.pushState({ sub: 1 }, '', '#' + h0); }
+    else if (!h0 || h0 === 'domov') history.replaceState({ home: 1 }, '', '#domov');
+  } catch {}
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const v = a.getAttribute('href').slice(1); if (!VIEWS.includes(v)) return;
+    e.preventDefault();
+    if (v === 'domov') { if (isSub()) history.back(); else { route(); scrollTo(0, 0); } return; }
+    try { if (isSub()) history.replaceState({ sub: 1 }, '', '#' + v); else history.pushState({ sub: 1 }, '', '#' + v); }
+    catch { location.hash = v; return; }
+    route(); scrollTo(0, 0);
+  });
+})();
 
 function bindChips(id, key, render) {
   $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st[key] = b.dataset.v; store.set(key, st[key]); render(); });
