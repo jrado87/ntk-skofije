@@ -5719,6 +5719,139 @@
      "dbl": true
     }
    ]
+  },
+  "17884": {
+   "id": 17884,
+   "round": 10,
+   "date": "2026-12-14T19:00",
+   "home": "Ventus",
+   "away": "GOŠ Ozeljan",
+   "hs": 8,
+   "as": 2,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Aleksander Mervič"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Matjaž Krašna"
+     ],
+     "v": [
+      "Tomaž Logar"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Kruno Vitkovič"
+     ],
+     "v": [
+      "Evgen Logar"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Jure Logar"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Matjaž Krašna",
+      "Samuel Poljšak"
+     ],
+     "v": [
+      "Jure Logar",
+      "Evgen Logar"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": true
+    }
+   ]
   }
  }
 }

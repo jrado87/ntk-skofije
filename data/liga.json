@@ -51,7 +51,7 @@
    "pts": 11
   },
   {
-   "rank": 11,
+   "rank": 12,
    "team": "Gorica II",
    "played": 7,
    "w": 5,
@@ -112,26 +112,26 @@
   },
   {
    "rank": 10,
-   "team": "GOŠ Ozeljan",
-   "played": 8,
-   "w": 0,
-   "d": 0,
-   "l": 8,
-   "diff": -64,
-   "gw": 8,
-   "gl": 72,
-   "pts": 0
-  },
-  {
-   "rank": 12,
    "team": "Ventus",
-   "played": 7,
-   "w": 0,
+   "played": 8,
+   "w": 1,
    "d": 0,
    "l": 7,
-   "diff": -46,
-   "gw": 12,
-   "gl": 58,
+   "diff": -40,
+   "gw": 20,
+   "gl": 60,
+   "pts": 2
+  },
+  {
+   "rank": 11,
+   "team": "GOŠ Ozeljan",
+   "played": 9,
+   "w": 0,
+   "d": 0,
+   "l": 9,
+   "diff": -70,
+   "gw": 10,
+   "gl": 80,
    "pts": 0
   }
  ],
@@ -358,6 +358,26 @@
   },
   {
    "rank": 23,
+   "name": "Matjaž Krašna",
+   "team": "Ventus",
+   "w": 9,
+   "l": 15,
+   "sw": 32,
+   "sl": 52,
+   "pts": 18
+  },
+  {
+   "rank": 24,
+   "name": "Samuel Poljšak",
+   "team": "Ventus",
+   "w": 8,
+   "l": 15,
+   "sw": 36,
+   "sl": 52,
+   "pts": 16
+  },
+  {
+   "rank": 25,
    "name": "Dušan Bažato",
    "team": "Gorica Veterani",
    "w": 7,
@@ -367,7 +387,7 @@
    "pts": 14
   },
   {
-   "rank": 24,
+   "rank": 26,
    "name": "Karin Praček",
    "team": "Burja mladi",
    "w": 6,
@@ -377,33 +397,13 @@
    "pts": 12
   },
   {
-   "rank": 25,
+   "rank": 27,
    "name": "Jernej Kokelj",
    "team": "Postojna",
    "w": 6,
    "l": 3,
    "sw": 20,
    "sl": 11,
-   "pts": 12
-  },
-  {
-   "rank": 26,
-   "name": "Samuel Poljšak",
-   "team": "Ventus",
-   "w": 6,
-   "l": 14,
-   "sw": 30,
-   "sl": 48,
-   "pts": 12
-  },
-  {
-   "rank": 27,
-   "name": "Matjaž Krašna",
-   "team": "Ventus",
-   "w": 6,
-   "l": 15,
-   "sw": 23,
-   "sl": 50,
    "pts": 12
   },
   {
@@ -428,6 +428,16 @@
   },
   {
    "rank": 30,
+   "name": "Jure Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 5,
+   "l": 5,
+   "sw": 17,
+   "sl": 16,
+   "pts": 10
+  },
+  {
+   "rank": 31,
    "name": "Jure Makovec",
    "team": "Burja mladi",
    "w": 5,
@@ -437,7 +447,7 @@
    "pts": 10
   },
   {
-   "rank": 31,
+   "rank": 32,
    "name": "Jasna Šebjanič Pupis",
    "team": "Postojna",
    "w": 5,
@@ -447,7 +457,7 @@
    "pts": 10
   },
   {
-   "rank": 32,
+   "rank": 33,
    "name": "Evgen Nabergoj",
    "team": "Kamnje",
    "w": 5,
@@ -455,16 +465,6 @@
    "sw": 20,
    "sl": 50,
    "pts": 10
-  },
-  {
-   "rank": 33,
-   "name": "Jure Logar",
-   "team": "GOŠ Ozeljan",
-   "w": 4,
-   "l": 5,
-   "sw": 14,
-   "sl": 16,
-   "pts": 8
   },
   {
    "rank": 34,
@@ -548,6 +548,16 @@
   },
   {
    "rank": 42,
+   "name": "Evgen Logar",
+   "team": "GOŠ Ozeljan",
+   "w": 3,
+   "l": 17,
+   "sw": 15,
+   "sl": 53,
+   "pts": 6
+  },
+  {
+   "rank": 43,
    "name": "Jan Radovac",
    "team": "Škofije 2",
    "w": 2,
@@ -557,7 +567,7 @@
    "pts": 4
   },
   {
-   "rank": 43,
+   "rank": 44,
    "name": "Stane Glažar",
    "team": "Postojna",
    "w": 2,
@@ -567,7 +577,17 @@
    "pts": 4
   },
   {
-   "rank": 44,
+   "rank": 45,
+   "name": "Kruno Vitkovič",
+   "team": "Ventus",
+   "w": 2,
+   "l": 10,
+   "sw": 9,
+   "sl": 32,
+   "pts": 4
+  },
+  {
+   "rank": 46,
    "name": "Peter Vodopivec",
    "team": "Kamnje",
    "w": 2,
@@ -577,17 +597,7 @@
    "pts": 4
   },
   {
-   "rank": 45,
-   "name": "Evgen Logar",
-   "team": "GOŠ Ozeljan",
-   "w": 2,
-   "l": 15,
-   "sw": 11,
-   "sl": 46,
-   "pts": 4
-  },
-  {
-   "rank": 46,
+   "rank": 47,
    "name": "Miha Režun",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -597,7 +607,7 @@
    "pts": 2
   },
   {
-   "rank": 47,
+   "rank": 48,
    "name": "Mitja Gašperič",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -607,7 +617,7 @@
    "pts": 2
   },
   {
-   "rank": 48,
+   "rank": 49,
    "name": "Vincent Cergolj",
    "team": "Jadra Morje Izola",
    "w": 1,
@@ -617,7 +627,7 @@
    "pts": 2
   },
   {
-   "rank": 49,
+   "rank": 50,
    "name": "Andrej Masilo",
    "team": "Burja veterani",
    "w": 1,
@@ -627,7 +637,7 @@
    "pts": 2
   },
   {
-   "rank": 50,
+   "rank": 51,
    "name": "Gorazd Nastran",
    "team": "Postojna",
    "w": 1,
@@ -637,7 +647,7 @@
    "pts": 2
   },
   {
-   "rank": 51,
+   "rank": 52,
    "name": "Talite Barrile",
    "team": "Škofije 1",
    "w": 0,
@@ -647,7 +657,7 @@
    "pts": 0
   },
   {
-   "rank": 52,
+   "rank": 53,
    "name": "Tadija Petrovič",
    "team": "Burja veterani",
    "w": 0,
@@ -657,23 +667,13 @@
    "pts": 0
   },
   {
-   "rank": 53,
+   "rank": 54,
    "name": "Gregor Leban",
    "team": "GOŠ Ozeljan",
    "w": 0,
    "l": 10,
    "sw": 6,
    "sl": 30,
-   "pts": 0
-  },
-  {
-   "rank": 54,
-   "name": "Kruno Vitkovič",
-   "team": "Ventus",
-   "w": 0,
-   "l": 9,
-   "sw": 2,
-   "sl": 27,
    "pts": 0
   },
   {
@@ -688,22 +688,22 @@
   },
   {
    "rank": 56,
-   "name": "Tomaž Logar",
+   "name": "Aleksander Mervič",
    "team": "GOŠ Ozeljan",
    "w": 0,
-   "l": 16,
-   "sw": 3,
-   "sl": 48,
+   "l": 22,
+   "sw": 15,
+   "sl": 66,
    "pts": 0
   },
   {
    "rank": 57,
-   "name": "Aleksander Mervič",
+   "name": "Tomaž Logar",
    "team": "GOŠ Ozeljan",
    "w": 0,
-   "l": 20,
-   "sw": 13,
-   "sl": 60,
+   "l": 19,
+   "sw": 5,
+   "sl": 57,
    "pts": 0
   }
  ],
@@ -1307,8 +1307,8 @@
    "home": "Ventus",
    "away": "GOŠ Ozeljan",
    "time": "19:00",
-   "hs": null,
-   "as": null,
+   "hs": 8,
+   "as": 2,
    "id": 17884,
    "date": "2026-12-14T19:00",
    "bye": false
