@@ -5720,6 +5720,139 @@
     }
    ]
   },
+  "17881": {
+   "id": 17881,
+   "round": 10,
+   "date": "2026-12-16T18:30",
+   "home": "Kamnje",
+   "away": "Postojna",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Peter Vodopivec"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Stane Glažar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Stane Glažar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Martin Curk"
+     ],
+     "v": [
+      "Iztok Nadoh"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Martin Čučič"
+     ],
+     "v": [
+      "Slavko Legat"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Evgen Nabergoj"
+     ],
+     "v": [
+      "Stane Glažar"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Peter Vodopivec",
+      "Martin Čučič"
+     ],
+     "v": [
+      "Slavko Legat",
+      "Iztok Nadoh"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
   "17884": {
    "id": 17884,
    "round": 10,
@@ -5849,6 +5982,139 @@
      ],
      "hs": 3,
      "vs": 2,
+     "dbl": true
+    }
+   ]
+  },
+  "17885": {
+   "id": 17885,
+   "round": 10,
+   "date": "2026-12-16T19:15",
+   "home": "Škofije 1",
+   "away": "Jadra Morje Izola",
+   "hs": 6,
+   "as": 4,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Miha Režun"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Miha Režun"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 1,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Edi Kocjančič"
+     ],
+     "v": [
+      "Samo Bezjak"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Dušan Pakovič"
+     ],
+     "v": [
+      "Miha Režun"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Matjaž Primc"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Dušan Pakovič",
+      "Tjaš Tence"
+     ],
+     "v": [
+      "Matjaž Primc",
+      "Samo Bezjak"
+     ],
+     "hs": 3,
+     "vs": 1,
      "dbl": true
     }
    ]
