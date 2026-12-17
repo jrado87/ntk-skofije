@@ -5853,6 +5853,139 @@
     }
    ]
   },
+  "17883": {
+   "id": 17883,
+   "round": 10,
+   "date": "2026-12-16T20:00",
+   "home": "Gorica II",
+   "away": "Burja veterani",
+   "hs": 9,
+   "as": 1,
+   "games": [
+    {
+     "n": 1,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 2,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 3,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 4,
+     "h": [
+      "Zdenko Čargo"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 1,
+     "dbl": false
+    },
+    {
+     "n": 5,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 6,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 0,
+     "vs": 3,
+     "dbl": false
+    },
+    {
+     "n": 7,
+     "h": [
+      "Jordan Jakin"
+     ],
+     "v": [
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 8,
+     "h": [
+      "Tadej Kenda"
+     ],
+     "v": [
+      "Iztok Kovač"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": false
+    },
+    {
+     "n": 9,
+     "h": [
+      "Alessandro Rupil"
+     ],
+     "v": [
+      "Toni Žvokelj"
+     ],
+     "hs": 3,
+     "vs": 2,
+     "dbl": false
+    },
+    {
+     "n": 10,
+     "h": [
+      "Alessandro Rupil",
+      "Zdenko Čargo"
+     ],
+     "v": [
+      "Iztok Kovač",
+      "Tadija Petrovič"
+     ],
+     "hs": 3,
+     "vs": 0,
+     "dbl": true
+    }
+   ]
+  },
   "17884": {
    "id": 17884,
    "round": 10,
