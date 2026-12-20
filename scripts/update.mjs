@@ -1,7 +1,9 @@
 // Prebere liga.si, ntk-skofije.si in ntzs.si z nevidnim brskalnikom (Playwright)
 // in zapiše data/*.json. Če kateri vir ne uspe, ostane prejšnja datoteka.
 import { chromium } from 'playwright';
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
@@ -106,6 +108,27 @@ async function scrapeGames(page, matches) {
   log(`  dvoboji: prebranih ${done}, skupaj ${Object.keys(keep).length}`);
 }
 
+// Ročno naložena lestvica Top12 (mapa top12/ v repozitoriju): velja, dokler klubska stran ne objavi nove slike.
+const PAGES_URL = process.env.PAGES_URL || (process.env.GITHUB_REPOSITORY ? `https://${process.env.GITHUB_REPOSITORY.split('/')[0]}.github.io/${process.env.GITHUB_REPOSITORY.split('/')[1]}/` : 'https://jrado87.github.io/ntk-skofije/');
+async function withManualTop12(site) {
+  const siteImg = site?.image || null;
+  const DIR = process.env.TOP12_DIR ? new URL(`file://${process.env.TOP12_DIR.replace(/\/?$/, '/')}`) : new URL('../top12/', import.meta.url);
+  const files = (await readdir(DIR).catch(() => [])).filter(f => /\.(png|jpe?g|webp)$/i.test(f));
+  if (!files.length) return site ? { ...site, key: siteImg, src: 'stran' } : site;
+  const when = f => { try { return +execFileSync('git', ['log', '-1', '--format=%ct', '--', `top12/${f}`], { cwd: new URL('..', import.meta.url) }).toString().trim() || 0; } catch { return 0; } };
+  const f = files.map(f => [f, when(f)]).sort((a, b) => b[1] - a[1] || b[0].localeCompare(a[0]))[0][0];
+  const hash = createHash('sha1').update(await readFile(new URL(encodeURIComponent(f), DIR))).digest('hex');
+  const st = await readJson('top12-rocno.json', {});
+  if (st.hash !== hash) { Object.assign(st, { hash, file: f, base: siteImg, after: null, at: new Date().toISOString() }); await writeJson('top12-rocno.json', st); log(`  Top12: nova ročna slika ${f}`); }
+  const mkey = 'm:' + hash.slice(0, 12);
+  if (!siteImg || siteImg === st.base) {
+    log('  Top12: prikazujem ročno naloženo sliko');
+    return { image: `${PAGES_URL}top12/${encodeURIComponent(f)}?v=${hash.slice(0, 8)}`, podium: site?.podium || null, key: mkey, src: 'rocno' };
+  }
+  if (!st.after) { st.after = siteImg; await writeJson('top12-rocno.json', st); log('  Top12: klubska stran je objavila sliko, ta zdaj nadomesti ročno'); }
+  return { ...site, key: siteImg === st.after ? mkey : siteImg, src: 'stran' };
+}
+
 async function scrapeKlub(page) {
   await page.goto(KLUB_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
   const posts = await page.evaluate(`(${extractKlubObjave})()`);
@@ -122,6 +145,7 @@ async function scrapeKlub(page) {
       return { image: full(lest) || null, podium: full(podij) || null };
     });
   } catch (e) { log('  Top12 ni uspel:', e.message); }
+  top12 = await withManualTop12(top12);
   let razpored = null;
   try {
     razpored = await page.evaluate(`(${extractRazpored})()`);

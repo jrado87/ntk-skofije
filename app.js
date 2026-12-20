@@ -275,7 +275,7 @@ const nextOf = g => { const now = Date.now() - 4 * 36e5; return (g?.dates || [])
 function setGrp(v) {
   grp = GROUPS.includes(v) ? v : null; grpEdit = false;
   store.set('grp', grp); window.NTK.grp = grp;
-  if (D.klub?.top12?.image) store.set('grpImg', D.klub.top12.image);
+  { const t = D.klub?.top12; if (t && (t.key || t.image)) store.set('grpImg', t.key || t.image); }
   renderClub(); renderRazpored();
   dispatchEvent(new Event('ntk:grp'));
 }
@@ -293,7 +293,7 @@ function renderClub() {
     return;
   }
   const g = G.find(x => x.g === grp), n = nextOf(g);
-  const img = D.klub?.top12?.image, seen = store.get('grpImg', null);
+  const img = D.klub?.top12?.key || D.klub?.top12?.image, seen = store.get('grpImg', null);
   if (img && !seen) store.set('grpImg', img);
   const ask = img && seen && seen !== img;
   let body;
@@ -324,7 +324,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-grp],[data-grpedit],[data-grpok]'); if (!b) return;
   if (b.dataset.grp) setGrp(b.dataset.grp);
   else if (b.dataset.grpedit) { grpEdit = true; renderClub(); }
-  else if (b.dataset.grpok) { if (D.klub?.top12?.image) store.set('grpImg', D.klub.top12.image); renderClub(); }
+  else if (b.dataset.grpok) { { const t = D.klub?.top12; if (t && (t.key || t.image)) store.set('grpImg', t.key || t.image); } renderClub(); }
 });
 
 /* ---------- skupno ---------- */
