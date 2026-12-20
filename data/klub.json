@@ -143,8 +143,10 @@
   }
  ],
  "top12": {
-  "image": "https://site-1793722.mozfiles.com/files/1793722/Lestvica_Top12_03.png",
-  "podium": "https://site-1793722.mozfiles.com/files/1793722/Podij_25-26.jpg"
+  "image": "https://jrado87.github.io/ntk-skofije/top12/lestvica.png?v=52ee9a6e",
+  "podium": "https://site-1793722.mozfiles.com/files/1793722/Podij_25-26.jpg",
+  "key": "m:52ee9a6ea8a4",
+  "src": "rocno"
  },
  "razpored": {
   "groups": [
