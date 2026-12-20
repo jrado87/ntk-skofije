@@ -5,6 +5,10 @@ on:
     # vsake 3 ure (čas je v UTC)
     - cron: "17 */3 * * *"
   workflow_dispatch: {}
+  # takoj, ko v mapo top12/ naložiš novo lestvico
+  push:
+    paths:
+      - "top12/**"
 
 permissions:
   contents: write
@@ -35,7 +39,7 @@ jobs:
 
       - name: Shrani spremembe
         run: |
-          if git diff --quiet -- data/; then
+          if [ -z "$(git status --porcelain -- data/)" ]; then
             echo "Ni novih podatkov."
             exit 0
           fi
