@@ -136,12 +136,15 @@ async function scrapeKlub(page) {
   let top12 = null;
   try {
     await page.goto(TOP12_URL, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForLoadState('load', { timeout: 20000 }).catch(() => {});
     top12 = await page.evaluate(() => {
-      const imgs = [...document.querySelectorAll('img')].map(i => i.currentSrc || i.src);
-      const lest = imgs.find(s => /lestvica/i.test(s));
-      const podij = imgs.find(s => /podij/i.test(s));
+      const all = [...document.querySelectorAll('img')].map(i => ({ src: i.currentSrc || i.src, area: (i.naturalWidth || i.width || 0) * (i.naturalHeight || i.height || 0) }));
+      const podij = all.find(x => /podij/i.test(x.src));
+      // lestvica: najprej slika z »lestvica« v imenu, sicer največja slika na strani (predsednik jo včasih prilepi kot base64img_….png)
+      const cand = all.filter(x => x.src && !/podij|crta|logo|favicon|icon/i.test(x.src) && !/\/(small|thumb)\//.test(x.src));
+      const lest = cand.find(x => /lestvica/i.test(x.src)) || cand.sort((a, b) => b.area - a.area).find(x => x.area >= 200 * 200) || cand.find(x => /base64img/i.test(x.src));
       // poskusi dobiti polno velikost (brez /medium/)
-      const full = s => s && s.replace('/medium/', '/');
+      const full = x => x && x.src.replace('/medium/', '/');
       return { image: full(lest) || null, podium: full(podij) || null };
     });
   } catch (e) { log('  Top12 ni uspel:', e.message); }
