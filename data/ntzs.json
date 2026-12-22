@@ -156,11 +156,15 @@
      "title": "23. Božično novoletni turnir v namiznem tenisu za rekreativce",
      "head": "nedelja, 20.12.2026, KOZJE",
      "razpis": "https://ntzs.si/wp-content/uploads/Razpis-NT-Bozicno-novoletni-turnir-Kozje2026.pdf",
-     "rezultati": null,
+     "rezultati": "https://ntzs.si/wp-content/uploads/Rezultati-Bozicno-novoletni-turnir-Kozje2026.pdf",
      "links": [
       {
        "label": "RAZPIS",
        "url": "https://ntzs.si/wp-content/uploads/Razpis-NT-Bozicno-novoletni-turnir-Kozje2026.pdf"
+      },
+      {
+       "label": "REZULTATI",
+       "url": "https://ntzs.si/wp-content/uploads/Rezultati-Bozicno-novoletni-turnir-Kozje2026.pdf"
       }
      ]
     },
