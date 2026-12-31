@@ -2,23 +2,23 @@
  "sources": {
   "liga": {
    "ok": true,
-   "checkedAt": "2026-12-30T21:54:19.402Z",
-   "okAt": "2026-12-30T21:54:19.402Z",
+   "checkedAt": "2026-12-31T01:15:53.282Z",
+   "okAt": "2026-12-31T01:15:53.282Z",
    "changedAt": "2026-12-19T18:54:25.692Z"
   },
   "klub": {
    "ok": true,
-   "checkedAt": "2026-12-30T21:54:21.074Z",
-   "okAt": "2026-12-30T21:54:21.074Z",
+   "checkedAt": "2026-12-31T01:15:54.870Z",
+   "okAt": "2026-12-31T01:15:54.870Z",
    "changedAt": "2026-12-29T13:15:09.427Z"
   },
   "ntzs": {
    "ok": true,
-   "checkedAt": "2026-12-30T21:54:23.335Z",
-   "okAt": "2026-12-30T21:54:23.335Z",
+   "checkedAt": "2026-12-31T01:15:57.057Z",
+   "okAt": "2026-12-31T01:15:57.057Z",
    "changedAt": "2026-12-22T13:15:56.157Z"
   }
  },
- "updatedAt": "2026-12-30T21:54:23.374Z",
+ "updatedAt": "2026-12-31T01:15:57.089Z",
  "note": "začetni podatki – prepiše jih prva samodejna osvežitev"
 }
